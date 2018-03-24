@@ -50,11 +50,14 @@ Constant involvement of customers and developers.
 * angular2 ,ionic2, (html,css,TypeScript)--[visual code] 
 * Server Side - Node JavaScript (deployment) heroku --[Postman]
 * DataBase - Mongo DB - (deployment) mLabs --[Robomongo] 
-
+***
 # Distribution
 heroku
+***
 # version control
 git/github
+***
 # Coding Convention
 we will be using the google code convention .
+***
 # Diagram
