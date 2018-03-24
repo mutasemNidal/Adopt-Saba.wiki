@@ -61,6 +61,6 @@ git/github
 we will be using the google code convention .
 ***
 # Diagram
-![Diagram](https://ibb.co/ewPcqS)
+![Diagram](https://i.imgur.com/f9gQUup.png)
 
 ***
