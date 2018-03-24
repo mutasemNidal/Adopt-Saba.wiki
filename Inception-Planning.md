@@ -16,4 +16,4 @@ The application will be developed in an agile(scrum) software development proces
 # Time Schedule
 $ current status
 
-| # | Task                | Evaluated Duration |
+| # | Task                      | Evaluated Duration |
