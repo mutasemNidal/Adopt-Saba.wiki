@@ -2,7 +2,7 @@
 # Developers
 * [Mutasem-Nidal](https://github.com/mutasemNidal)
 * [Abed-Akhras](https://github.com/abedakhras)
-* [Diaa-Qrea](https://github.com/diaaldin)
+* [Diaaldin-Qrea](https://github.com/diaaldin)
 # Diversity
 All team members are from different location, different skills , different ages(range 21-26) , different experiences.
 ## Education & Location
