@@ -35,4 +35,5 @@ we will take every iteration commitment seriously by delivering working software
 Everyone gives and feels the respect they deserve as a valued team member. Everyone contributes value even if it's simply enthusiasm. Developers respect the expertise of the customers and vice versa.
 #  Communication
 communication between members via gitter. 
+
 [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/Adopt-Saba/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
