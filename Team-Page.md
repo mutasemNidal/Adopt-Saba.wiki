@@ -1,7 +1,6 @@
 # Team
 # Developers
 
-| # | Task               | Evaluated Duration|
 |---|---------------------------------|------------|
 | 1 | [Mutasem-Nidal](https://github.com/mutasemNidal)     | 2 days |
 | 2 | [Abed-Akhras](https://github.com/abedakhras)| 4 days |
