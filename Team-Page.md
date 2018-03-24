@@ -1,4 +1,4 @@
-# team
+# Team
 # Developers
 * [Mutasem-Nidal](https://github.com/mutasemNidal)
 * [Abed-Akhras](https://github.com/abedakhras)
