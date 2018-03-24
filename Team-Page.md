@@ -2,13 +2,13 @@
 # Developers
 
 1. [Mutasem-Nidal](https://github.com/mutasemNidal)
-* ![mutasem](https://avatars2.githubusercontent.com/u/23449250?s=120&v=4)
+   ![mutasem](https://avatars2.githubusercontent.com/u/23449250?s=120&v=4)
 2. [Abed-Akhras](https://github.com/abedakhras)
 3. [Diaaldin-Qrea](https://github.com/diaaldin)
 4. [Ahmad-Asela](https://github.com/a7mad799)
-* ![ahmad](https://avatars2.githubusercontent.com/u/37625306?s=120&v=4)
+   ![ahmad](https://avatars2.githubusercontent.com/u/37625306?s=120&v=4)
 5. [Tamer-Dwyat](https://github.com/tameram)
-* ![tamer](https://avatars1.githubusercontent.com/u/12006284?s=120&v=4)
+   ![tamer](https://avatars1.githubusercontent.com/u/12006284?s=120&v=4)
 
 # Diversity
 All team members are from different location, different skills , different ages(range 21-26) , different experiences.
