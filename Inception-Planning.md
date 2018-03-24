@@ -21,7 +21,7 @@ $ current status
 | 1 | Initial Requirements according to client	           | 2 days |
 | 2 | Learning to work with ionic           | 4 days |
 | 3 | Initial Design and Documentation	           | 3 days |	
-| 4 | $ Initial prototype	           | 4 days |
+| 4 $ |  Initial prototype	           | 4 days |
 | 5 | Creating Server & DB	           | 7 days |
 | 6 | final Design - Documentation & graphs [after prototype feedback]	           | 5 days |
 | 7 | GUI for product (no func-[after prototype feedback] itr0	          | 10 days |
