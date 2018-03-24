@@ -4,7 +4,7 @@
 * [Abed-Akhras](https://github.com/abedakhras)
 * [Diaaldin-Qrea](https://github.com/diaaldin)
 * [Ahmad-Asela](https://github.com/a7mad799)
-* [Tamer-Dwyat](https://github.com/tameram)![tamer](https://avatars1.githubusercontent.com/u/12006284?s=400&v=4)
+* [Tamer-Dwyat](https://github.com/tameram)
 # Diversity
 All team members are from different location, different skills , different ages(range 21-26) , different experiences.
 ## Education & Location
