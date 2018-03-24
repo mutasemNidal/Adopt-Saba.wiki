@@ -8,4 +8,21 @@ All team members are from different location, different skills , different ages(
 ## Education & Location
  3 team members lived and raised in East Jerusalem ,1 team members lived and raised in the north, 1 member lived in the north, we all studied in different schools (American, Greek, Arabic,Jewish , public ,private ).
 ## Skills & Experiences
-every team member contributes a different skill & experience such as [DB, web design , SP applications, android , java , linux/windows , photoshop , server side programming] and non-programming skills such as [leadership ,enthusiasm, humor, Raise morale] when combined with team effort makes this team: as **one unit**
+Every team member contributes a different skill & experience such as [DB, web design , SP applications, android , java , linux/windows , photoshop , server side programming] and non-programming skills such as [leadership ,enthusiasm, humor, Raise morale] when combined with team effort makes this team: as **one unit**.
+# Client
+The client is a non-profit organization called: "Adopt a saba" 
+is a - project aims to alleviate the loneliness of the elderly living in the community and strengthen their sense of independence.
+(all the project employees are volunteers).
+# Project initiator
+Azrieli College of Engineering Jerusalem
+# Team values
+## 1. Simplicity:
+We will do what is needed and asked for, but no more. This will maximize the value created for the investment made to date. We will take small simple steps to our goal and mitigate failures as they happen. We will create something we are proud of, but wont be maintaining it.
+## 2. Communication:
+Everyone is part of the team, we communicate face to face daily(college),and via gitter chat when needed. we shouldn't ignore messages from our peers, and will work together on everything from requirements to code. We will create the best possible solution in team effort.
+## 3. Feedback:
+we will take every iteration commitment seriously by delivering working software. We demonstrate our software early and often then listen carefully and make any changes needed. We will talk about the project and adapt our process to it, not the other way around.& don't be shy to give positive feedback to your peers .
+## 4.Respect:
+Everyone gives and feels the respect they deserve as a valued team member. Everyone contributes value even if it's simply enthusiasm. Developers respect the expertise of the customers and vice versa.
+#  Communication
+communication between members via gitter. 
