@@ -17,3 +17,5 @@ The application will be developed in an agile(scrum) software development proces
 $ current status
 
 | # | Team (Name&Repo.)               | Deployment |
+|---|---------------------------------|------------|
+| 0 | [Example][example-repo]           | [Deploy of Example][example-deploy]              |
