@@ -1,14 +1,16 @@
 # Team
 # Developers
 
-1. [Mutasem-Nidal](https://github.com/mutasemNidal)
-   ![mutasem](https://avatars2.githubusercontent.com/u/23449250?s=120&v=4)
-2. [Abed-Akhras](https://github.com/abedakhras)
-3. [Diaaldin-Qrea](https://github.com/diaaldin)
-4. [Ahmad-Asela](https://github.com/a7mad799)
-   ![ahmad](https://avatars2.githubusercontent.com/u/37625306?s=120&v=4)
-5. [Tamer-Dwyat](https://github.com/tameram)
-   ![tamer](https://avatars1.githubusercontent.com/u/12006284?s=120&v=4)
+### Mutasem-Nidal
+[![mutasem](https://avatars2.githubusercontent.com/u/23449250?s=120&v=4)](https://github.com/mutasemNidal)
+### Abed-Akhras
+[Abed-Akhras](https://github.com/abedakhras)
+### Diaaldin-Krea
+[![dia](https://avatars3.githubusercontent.com/u/37268629?s=120&u=bed032188dc7fedbef230cbac12b59098d173adf&v=4)](https://github.com/diaaldin)
+### Ahmad-Asela
+[![ahmad](https://avatars2.githubusercontent.com/u/37625306?s=120&v=4)](https://github.com/a7mad799)
+### Tamer-Dwyat 
+[![tamer](https://avatars1.githubusercontent.com/u/12006284?s=120&v=4)](https://github.com/tameram)
 
 # Diversity
 All team members are from different location, different skills , different ages(range 21-26) , different experiences.
