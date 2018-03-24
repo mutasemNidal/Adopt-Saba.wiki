@@ -15,4 +15,4 @@ The application will be developed in an agile(scrum) software development proces
 * release sprint get evaluation from client (changes if needed) - iterations till the project is done .
 # Time Schedule
 $ current status
-|# | [Task]| [Evaluated Duration]|
+|[#] | [Task]| [Evaluated Duration]|
