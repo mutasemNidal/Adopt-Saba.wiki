@@ -47,6 +47,10 @@ before starting a sprint will do a fast members meeting and divide the missions 
 In the meeting with the client we will discuss project's priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.
 * ## Requirements Inflation : 
 Constant involvement of customers and developers.
+* ## The client is not sure about his final product
+We will reach a compromise with the client .
+* ## The server will collapse with large amount of users 
+we will offer to the client to buy better server .
 
 ***
 # Development & Tools & Deployment
