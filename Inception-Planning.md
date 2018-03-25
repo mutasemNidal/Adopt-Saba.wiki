@@ -1,5 +1,6 @@
 # Process 
 The application will be developed in an agile(scrum) software development process.that includes releases after each sprint.
+We handle the project issues in the built in system GitHub offers.
 ***
 # General Features List
 * create DB that includes volunteers info.
@@ -9,8 +10,9 @@ The application will be developed in an agile(scrum) software development proces
 * display the volunteers info in tables for the coordinators.
 ***
 # Initial planning & Assessment
-* meeting with the client to - finalize the requirements
-* team members meeting to choose - coding language , development environment, general DB design,distribution, select preferred missions for each member.
+* Weekly meeting with the client to - finalize the requirements
+* First team meeting to choose the development environment and coding language ,general DB design,distribution & select preferred missions for each member.
+* team members weekly meeting to check the development mission  
 * make sure all team members aware of the technologies used in development.
 * manage the sprints by importance and relevance for the release (very important).
 * release sprint get evaluation from client (changes if needed) - iterations till the project is done .
