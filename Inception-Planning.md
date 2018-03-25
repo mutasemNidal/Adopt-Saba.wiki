@@ -47,6 +47,7 @@ before starting a sprint will do a fast members meeting and divide the missions 
 In the meeting with the client we will discuss project's priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.
 * ## Requirements Inflation : 
 Constant involvement of customers and developers.
+
 ***
 # Development & Tools & Deployment
 * angular2 ,ionic2, (html,css,TypeScript)--[visual code] 
@@ -54,13 +55,13 @@ Constant involvement of customers and developers.
 * DataBase - Mongo DB - (deployment) mLabs --[Robomongo] 
 ***
 # Distribution
-heroku
+https://www.heroku.com/
 ***
 # version control
 git/github
 ***
 # Coding Convention
-we will be using the google code convention .
+Modular coding convention with the tools of angular 2.
 ***
 # Diagram
 ![Diagram](https://i.imgur.com/f9gQUup.png)
