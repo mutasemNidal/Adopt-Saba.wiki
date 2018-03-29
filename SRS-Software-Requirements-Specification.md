@@ -100,7 +100,7 @@ The application will be designed in Server-Client model.
 <img width="600" src="https://i.imgur.com/AT0EBxS.jpg" alt="Main use case" border="0">
 
 ## Application Use Case
-<img width="650" height="600" src="https://i.imgur.com/qZLqc6N.jpg" alt="Main use case" border="0">
+<img width="800" height="500" src="https://i.imgur.com/qZLqc6N.jpg" alt="Main use case" border="0">
 
 ## Site Use Case
 picture will add soon...
