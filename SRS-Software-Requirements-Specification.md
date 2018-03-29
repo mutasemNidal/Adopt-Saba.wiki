@@ -13,26 +13,7 @@ For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt
 
 # Related Documents : 
 visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
-
-# Prototype & Risk Status : 
-## Prototype : 
-our project is divided for two parts : 
-
-**First One is the reports management:**
-
-<a href="https://ibb.co/fYBE27"><img width="20%" src="https://preview.ibb.co/hy4qaS/LOGIN_copy.jpg" alt="LOGIN_copy" border="0"></a>
-<a href="https://ibb.co/ecfVaS"><img img width="20%" src="https://preview.ibb.co/j1kwFS/profile_copy.jpg" alt="profile_copy" border="0"></a>
-<a href="https://ibb.co/enhMh7"><img img width="20%" src="https://preview.ibb.co/j34qaS/rakazem.jpg" alt="rakazem" border="0"></a>
-<a href="https://ibb.co/bUaJUn"><img img width="20%" src="https://preview.ibb.co/mF0VaS/report.jpg" alt="report" border="0"></a><br />
-**Second part is an application for Volunteers which work on android and ios:**
-
-<a href="https://ibb.co/k8ba9n"><img width="10%" src="https://thumb.ibb.co/k8ba9n/1.jpg" alt="1" border="0"></a> 
-<a href="https://ibb.co/hWtoUn"><img width="10%" src="https://thumb.ibb.co/hWtoUn/2.jpg" alt="2" border="0"></a> 
-<a href="https://ibb.co/bN3Bh7"><img width="10%" src="https://thumb.ibb.co/bN3Bh7/3.jpg" alt="3" border="0"></a>
-<a href="https://ibb.co/ixBWh7"><img width="10%" src="https://thumb.ibb.co/ixBWh7/4.jpg" alt="4" border="0"></a>
-<a href="https://ibb.co/ebc427"><img width="10%" src="https://thumb.ibb.co/ebc427/5.jpg" alt="5" border="0"></a>
-<a href="https://ibb.co/naYNpn"><img width="10%" src="https://thumb.ibb.co/naYNpn/6.jpg" alt="6" border="0"></a>
-
+ 
 # Risks : 
 ## Lack of experience :
 In development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience.
@@ -71,8 +52,8 @@ we will offer to the client to buy better server .
   * Hardware Requirements
   * Software Requirements
   * Additional Requirements
-*User Interface Prototype
-*Client review
+* [User Interface Prototype](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-interface-prototype)
+* Client review
 
 # Introduction : 
 Adopt-grandfather project aims to ease the loneliness of the elderly in the community and strengthen their sense of independence, through contact with student volunteers. The duo meets once a week in the elderly home, the content of the meetings varies according to the participants' interests. Our next step is to build an application that will allow volunteers to Write down their details in order to register for the program and specify the contents of the meeting with the elderly. We will transfer the details to the coordinators' interface so that they will check the details they had received and then submit final reports to the manager.
@@ -121,3 +102,31 @@ picture will add soon...
 picture will add soon...
 ## Site Use Case
 picture will add soon...
+# User Stories
+
+# Other non functional requirements
+
+## Hardware Requirements
+
+## Software Requirements
+
+## Additional Requirements
+
+## User Interface Prototype
+our project is divided for two parts : 
+**First One is the reports management:**
+
+<a href="https://ibb.co/fYBE27"><img width="20%" src="https://preview.ibb.co/hy4qaS/LOGIN_copy.jpg" alt="LOGIN_copy" border="0"></a>
+<a href="https://ibb.co/ecfVaS"><img img width="20%" src="https://preview.ibb.co/j1kwFS/profile_copy.jpg" alt="profile_copy" border="0"></a>
+<a href="https://ibb.co/enhMh7"><img img width="20%" src="https://preview.ibb.co/j34qaS/rakazem.jpg" alt="rakazem" border="0"></a>
+<a href="https://ibb.co/bUaJUn"><img img width="20%" src="https://preview.ibb.co/mF0VaS/report.jpg" alt="report" border="0"></a><br />
+**Second part is an application for Volunteers which work on android and ios:**
+
+<a href="https://ibb.co/k8ba9n"><img width="10%" src="https://thumb.ibb.co/k8ba9n/1.jpg" alt="1" border="0"></a> 
+<a href="https://ibb.co/hWtoUn"><img width="10%" src="https://thumb.ibb.co/hWtoUn/2.jpg" alt="2" border="0"></a> 
+<a href="https://ibb.co/bN3Bh7"><img width="10%" src="https://thumb.ibb.co/bN3Bh7/3.jpg" alt="3" border="0"></a>
+<a href="https://ibb.co/ixBWh7"><img width="10%" src="https://thumb.ibb.co/ixBWh7/4.jpg" alt="4" border="0"></a>
+<a href="https://ibb.co/ebc427"><img width="10%" src="https://thumb.ibb.co/ebc427/5.jpg" alt="5" border="0"></a>
+<a href="https://ibb.co/naYNpn"><img width="10%" src="https://thumb.ibb.co/naYNpn/6.jpg" alt="6" border="0"></a>
+
+## Client review
