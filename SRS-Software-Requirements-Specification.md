@@ -14,7 +14,7 @@ For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt
 # Related Documents : 
 visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
 
-#Prototype & Risk Status : 
+# Prototype & Risk Status : 
 ## Prototype : 
 our project is divided for two parts : 
 
@@ -53,19 +53,19 @@ We will reach a compromise with the client .
 we will offer to the client to buy better server .
 
 # Table of Contents : 
-* [Introduction](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#introduction-)
-  * [Goal](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#goal-)
-  * [Scope](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#scope-)
-    * [Front End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#front-end)
-    * [Back End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#back-end)
-    * [System Limitations](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#system-limitations)
-    * [Performance and Reliability](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#performance-and-reliability)
-  * [Glossary](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#glossary-)
-* [Use Cases](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#use-cases)
-  * [Actor & Stakeholder Table](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#actor-and-stakeholder-table)
-  * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#main-use-case-diagrams)
-  * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#application-use-case)
-  * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#site-use-case)
+* [Introduction](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#introduction-)
+  * [Goal](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#goal-)
+  * [Scope](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#scope-)
+    * [Front End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#front-end)
+    * [Back End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#back-end)
+    * [System Limitations](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#system-limitations)
+    * [Performance and Reliability](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#performance-and-reliability)
+  * [Glossary](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#glossary-)
+* [Use Cases](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#use-cases)
+  * [Actor & Stakeholder Table](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#actor-and-stakeholder-table)
+  * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#main-use-case-diagrams)
+  * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#application-use-case)
+  * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#site-use-case)
 * User Stories
 * Other non functional requirements
   * Hardware Requirements
