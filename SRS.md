@@ -1,1 +1,123 @@
-#  
+#  **General Information**
+# Project Name :
+**Adopt Saba**-For more information visit our [Home Page](https://github.com/mutasemNidal/Adopt-Saba/blob/master/README.md) 
+
+# Team : 
+1. [Diaaldin Krea](https://github.com/diaaldin)
+2. [Mutasem Nidal](https://github.com/mutasemNidal)
+3. [Abed Akhras](https://github.com/abedakhras)
+4. [Ahmad Asela](https://github.com/a7mad799)
+5. [Tamer Dwyat](https://github.com/tameram)
+
+For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt-Saba/wiki/Team-Page)
+
+# Related Documents : 
+visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
+
+#Prototype & Risk Status : 
+## Prototype : 
+our project is divided for two parts : 
+
+**First One is the reports management:**
+
+<a href="https://ibb.co/fYBE27"><img width="20%" src="https://preview.ibb.co/hy4qaS/LOGIN_copy.jpg" alt="LOGIN_copy" border="0"></a>
+<a href="https://ibb.co/ecfVaS"><img img width="20%" src="https://preview.ibb.co/j1kwFS/profile_copy.jpg" alt="profile_copy" border="0"></a>
+<a href="https://ibb.co/enhMh7"><img img width="20%" src="https://preview.ibb.co/j34qaS/rakazem.jpg" alt="rakazem" border="0"></a>
+<a href="https://ibb.co/bUaJUn"><img img width="20%" src="https://preview.ibb.co/mF0VaS/report.jpg" alt="report" border="0"></a><br />
+**Second part is an application for Volunteers which work on android and ios:**
+
+<a href="https://ibb.co/k8ba9n"><img width="10%" src="https://thumb.ibb.co/k8ba9n/1.jpg" alt="1" border="0"></a> 
+<a href="https://ibb.co/hWtoUn"><img width="10%" src="https://thumb.ibb.co/hWtoUn/2.jpg" alt="2" border="0"></a> 
+<a href="https://ibb.co/bN3Bh7"><img width="10%" src="https://thumb.ibb.co/bN3Bh7/3.jpg" alt="3" border="0"></a>
+<a href="https://ibb.co/ixBWh7"><img width="10%" src="https://thumb.ibb.co/ixBWh7/4.jpg" alt="4" border="0"></a>
+<a href="https://ibb.co/ebc427"><img width="10%" src="https://thumb.ibb.co/ebc427/5.jpg" alt="5" border="0"></a>
+<a href="https://ibb.co/naYNpn"><img width="10%" src="https://thumb.ibb.co/naYNpn/6.jpg" alt="6" border="0"></a>
+
+# Risks : 
+## Lack of experience :
+In development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience.
+
+## Team Collaboration :
+before starting a sprint will do a fast members meeting and divide the missions according to preference and skill of every member.
+
+## Bigger project then expected (Limited time) :
+In the meeting with the client we will discuss project's priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.
+
+## Requirements Inflation :
+Constant involvement of customers and developers.
+
+## The client is not sure about his final product :
+We will reach a compromise with the client .
+
+## The server will collapse with large amount of users :
+we will offer to the client to buy better server .
+
+# Table of Contents : 
+* [Introduction](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#introduction-)
+  * [Goal](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#goal-)
+  * [Scope](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#scope-)
+    * [Front End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#front-end)
+    * [Back End](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#back-end)
+    * [System Limitations](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#system-limitations)
+    * [Performance and Reliability](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#performance-and-reliability)
+  * [Glossary](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#glossary-)
+* [Use Cases](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#use-cases)
+  * [Actor & Stakeholder Table](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#actor-and-stakeholder-table)
+  * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#main-use-case-diagrams)
+  * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#application-use-case)
+  * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS/_edit#site-use-case)
+* User Stories
+* Other non functional requirements
+  * Hardware Requirements
+  * Software Requirements
+  * Additional Requirements
+*User Interface Prototype
+*Client review
+
+# Introduction : 
+Adopt-grandfather project aims to ease the loneliness of the elderly in the community and strengthen their sense of independence, through contact with student volunteers. The duo meets once a week in the elderly home, the content of the meetings varies according to the participants' interests. Our next step is to build an application that will allow volunteers to Write down their details in order to register for the program and specify the contents of the meeting with the elderly. We will transfer the details to the coordinators' interface so that they will check the details they had received and then submit final reports to the manager.
+## Goal : 
+The developed application will allow coordinator to manage volunteers and volunteers hours in an easy way, allow volunteers to reporting on volunteer hours in an easy way.
+## Scope : 
+The application will be designed in Server-Client model.
+### Front-End
+* On the application: 
+  * User (volunteer) provide private information 
+  * User (volunteer) report on volunteer hours
+* On the site:
+  * User (coordinator) provide private information 
+  * User (coordinator) collect the volunteer hours reports and fill monthly reports 
+  * User permissions (Admin,coordinators) on the site
+### Back-End
+* Data persistence using a Database on the application and the site
+* User permissions on the site
+### System Limitations
+* 
+* 
+### Performance and Reliability
+* The application would be light
+* The application will be optimized for mobile (android & iPhone) devices and computer devices 
+* The application would be consistent with the given information
+# Glossary : 
+
+|   |   Term  |                       Description                |
+|---|---------|--------------------------------------------------|
+| 1 | Admin   |A user who in practice can add or remove coordinators in the site |
+| 2 |Coordinators|A user who in practice can edit the server stored information in the site|
+| 3 |Volunteers|A user who in practice can fill information in the application|
+
+# Use Cases : 
+## Actor and stakeholder Table
+|   | Actor |                 Interests                |
+|---|-------|----------------------------------------|
+| 1 | Admin | The person that add and delete coordinators and he exist in the cite use case   |  
+| 2 | Coordinator | The actual person to edit the database and collect information from it, add and delete Volunteers and he exist in the application use case  |
+| 3 | Volunteer | The person that fill reports on the volunteer hours on the application and he exist in the application use case|
+| 4 | Database | Holds all information regarding volunteers duration and information,including personal information on the volunteers and the coordinators and it exist in all the use cases|
+
+## Main Use Case Diagrams
+picture will add soon...
+## Application Use Case
+picture will add soon...
+## Site Use Case
+picture will add soon...
