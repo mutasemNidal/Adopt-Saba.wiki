@@ -97,7 +97,8 @@ The application will be designed in Server-Client model.
 | 4 | Database | Holds all information regarding volunteers duration and information,including personal information on the volunteers and the coordinators and it exist in all the use cases|
 
 ## Main Use Case Diagrams
-picture will add soon...
+<img width="600" src="https://i.imgur.com/AT0EBxS.jpg" alt="Main use case" border="0">
+
 ## Application Use Case
 picture will add soon...
 ## Site Use Case
