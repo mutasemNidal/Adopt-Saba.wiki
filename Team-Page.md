@@ -13,7 +13,7 @@
 [![tamer](https://avatars1.githubusercontent.com/u/12006284?s=120&v=4)](https://github.com/tameram)
 
 # Diversity
-We are 5 men our age range is 21-26, each of us came from a different background, grow up in a different neighborhood in Jerusalem,and the North Each and every member of our group is a B.Sc student in software engineering at Azrieli JCE. In our group every team member has his strengths and weaknesses, have experience or not, and a big par of our mission is to emphasize and leverage each and every strength.
+We are 5 men our age range is 21-26, each of us came from a different background, grow up in a different neighborhood in Jerusalem,and the North Each and every member of our group is a B.Sc student in software engineering at Azrieli JCE. In our group every team member has his strengths and weaknesses, have experience or not, and a big part of our mission is to emphasize and leverage each and every strength.
 ## Education & Location
  3 team members lived and raised in East Jerusalem ,2 team members lived and raised in the north, we all studied in different schools (American, Greek, Arabic, public ,private ).
 ## Skills & Experiences
