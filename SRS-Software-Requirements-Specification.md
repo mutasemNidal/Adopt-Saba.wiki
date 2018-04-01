@@ -103,17 +103,26 @@ The application will be designed in Server-Client model.
 <img width="850" height="500" src="https://i.imgur.com/qZLqc6N.jpg" alt="Application use case" border="0">
 
 ## Site Use Case
-<img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Site use case" border="0">
+<img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
+
 # User Stories
 
 # Other non functional requirements
 
 ## Hardware Requirements
-PC or MAC
+* For the Site:
+  * PC or MAC 
+* For the Application:
+  * iPhone or Android SmartPhone
 ## Software Requirements
-* Windows 7 or later
-* macOS 9 or later
-* Internet Browser
+* For the Site:
+  * Windows 7 or later 
+  * macOS 9 or later
+  * Internet Browser
+* For the Application:
+  * IOS 7 or later 
+  * Android 5 or later 
+
 ## Additional Requirements
 
 ## User Interface Prototype
