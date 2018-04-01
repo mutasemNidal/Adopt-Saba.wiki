@@ -48,8 +48,8 @@ we will offer to the client to buy better server .
   * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#application-use-case)
   * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#site-use-case)
 * User Stories
-* [Other non functional requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#Other-non-functional-requirements)
-  * [Hardware Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification# Hardware-Requirements)
+* [Other non functional requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#other-non-functional-requirements)
+  * [Hardware Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#hardware-requirements)
   * [Software Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#software-requirements)
   * Additional Requirements
 * [User Interface Prototype](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-interface-prototype)
