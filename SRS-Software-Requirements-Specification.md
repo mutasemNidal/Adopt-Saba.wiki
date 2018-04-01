@@ -111,9 +111,9 @@ The application will be designed in Server-Client model.
 ## Hardware Requirements
 PC or MAC
 ## Software Requirements
-Windows 7 or later
-macOS 9 or later
-Internet Browser
+* Windows 7 or later
+* macOS 9 or later
+* Internet Browser
 ## Additional Requirements
 
 ## User Interface Prototype
