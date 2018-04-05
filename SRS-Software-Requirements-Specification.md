@@ -57,6 +57,7 @@ we will offer to the client to buy better server .
 
 # Introduction : 
 Adopt-grandfather project aims to ease the loneliness of the elderly in the community and strengthen their sense of independence, through contact with student volunteers. The duo meets once a week in the elderly home, the content of the meetings varies according to the participants' interests. Our next step is to build an application that will allow volunteers to Write down their details in order to register for the program and specify the contents of the meeting with the elderly. We will transfer the details to the coordinators' interface so that they will check the details they had received and then submit final reports to the manager.
+
 ## Goal : 
 The developed application will allow coordinator to manage volunteers and volunteers hours in an easy way, allow volunteers to reporting on volunteer hours in an easy way.
 ## Scope : 
@@ -79,6 +80,8 @@ The application will be designed in Server-Client model.
 * The application would be light
 * The application will be optimized for mobile (android & iPhone) devices and computer devices 
 * The application would be consistent with the given information
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 # Glossary : 
 
 |   |   Term  |                       Description                |
@@ -86,6 +89,9 @@ The application will be designed in Server-Client model.
 | 1 | Admin   |A user who in practice can add or remove coordinators in the site |
 | 2 |Coordinators|A user who in practice can edit the server stored information in the site|
 | 3 |Volunteers|A user who in practice can fill information in the application|
+
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # Use Cases : 
 ## Actor and stakeholder Table
@@ -105,6 +111,9 @@ The application will be designed in Server-Client model.
 ## Site Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
 
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+
 # User Stories
 |   |   Story |                       Description                |
 |---|---------|--------------------------------------------------|
@@ -113,6 +122,9 @@ The application will be designed in Server-Client model.
 |US3|Login to the site|When a coordinator tries to login in the site, they need to enter the user name and the password|
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
 |#|to be continue | later .....|
+
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # Other non functional requirements
 
@@ -132,7 +144,10 @@ The application will be designed in Server-Client model.
 
 ## Additional Requirements
 
-## User Interface Prototype
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+
+# User Interface Prototype
 our project is divided for two parts : 
 **First One is the reports management:**
 
@@ -149,5 +164,8 @@ our project is divided for two parts :
 <a href="https://ibb.co/ebc427"><img width="10%" src="https://thumb.ibb.co/ebc427/5.jpg" alt="5" border="0"></a>
 <a href="https://ibb.co/naYNpn"><img width="10%" src="https://thumb.ibb.co/naYNpn/6.jpg" alt="6" border="0"></a>
 
-## Client review
+# Client review
 The client surprised when he sew the prototype and told us that he didn't imagine it to be like this 
+
+
+                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
