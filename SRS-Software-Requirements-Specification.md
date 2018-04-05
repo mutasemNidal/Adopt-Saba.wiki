@@ -81,7 +81,7 @@ The application will be designed in Server-Client model.
 * The application will be optimized for mobile (android & iPhone) devices and computer devices 
 * The application would be consistent with the given information
 
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 # Glossary : 
 
 |   |   Term  |                       Description                |
@@ -90,8 +90,7 @@ The application will be designed in Server-Client model.
 | 2 |Coordinators|A user who in practice can edit the server stored information in the site|
 | 3 |Volunteers|A user who in practice can fill information in the application|
 
-
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # Use Cases : 
 ## Actor and stakeholder Table
@@ -111,8 +110,7 @@ The application will be designed in Server-Client model.
 ## Site Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
 
-
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # User Stories
 |   |   Story |                       Description                |
@@ -123,8 +121,7 @@ The application will be designed in Server-Client model.
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
 |#|to be continue | later .....|
 
-
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # Other non functional requirements
 
@@ -144,8 +141,7 @@ The application will be designed in Server-Client model.
 
 ## Additional Requirements
 
-
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # User Interface Prototype
 our project is divided for two parts : 
@@ -167,5 +163,4 @@ our project is divided for two parts :
 # Client review
 The client surprised when he sew the prototype and told us that he didn't imagine it to be like this 
 
-
-                                                                                         [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
+[to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
