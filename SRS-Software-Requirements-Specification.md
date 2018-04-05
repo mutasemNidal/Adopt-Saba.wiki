@@ -47,7 +47,7 @@ we will offer to the client to buy better server .
   * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#main-use-case-diagrams)
   * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#application-use-case)
   * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#site-use-case)
-* User Stories
+* [User Stories](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-stories)
 * [Other non functional requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#other-non-functional-requirements)
   * [Hardware Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#hardware-requirements)
   * [Software Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#software-requirements)
@@ -106,6 +106,13 @@ The application will be designed in Server-Client model.
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
 
 # User Stories
+|   |   Story |                       Description                |
+|---|---------|--------------------------------------------------|
+|US1|New volunteer certificate |When a volunteer tries to register in the application, they need to identify themselves And approved by coordinators|
+|US2|New coordinators certificate |When a coordinator tries to register in the site, they need to identify themselves And approved by the admin|
+|US3|Login to the site|When a coordinator tries to login in the site, they need to enter the user name and the password|
+|US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
+|#|to be continue | later .....|
 
 # Other non functional requirements
 
