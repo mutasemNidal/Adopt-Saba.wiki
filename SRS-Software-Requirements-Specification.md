@@ -62,27 +62,40 @@ Adopt-Saba project aims to ease the loneliness of the elderly in the community a
 The developed application will allow coordinator to manage volunteers meeting reports in an easy way, allow volunteers to report about the meetings in an easy way.
 
 ## Scope : 
-The application will be built 
+The product we developed is divided into two parts and two development environments: 
+* Web Application 
+* Mobile Application
+
+Which communicate through external databases (Google Or Godaddy Server) and SQL – Queries . 
+Part One Web Application:
+* The server side We developed in the language of PHP 7.2.4 latest version released, we used the CodeIgniter Web Framework environment, which is open source that provided for development and updating in the future.
+
+* Client side We have developed in different languages   :
+1. HTML-5 in which we defined the structure and content of the pages.
+2. CSS to design HTML patterns.
+3. JavaScript We used there  two important libraries, JQuery and Angular, to make the pages of the application to be more dynamic and more simple according to the requirements of the owner of the organization, and to reach the professional level of UI & UX.
+* Part two Mobile Application: 
+ We developed the application in AngularJS mainly IONIC FRAMEWORK. 
+The application works on the Android and IOS platforms with high level of graphic design, according to the requirements of the organization manager and to be at the professional level of UI & UX .
+ 
 ### Front-End
+  * User (volunteer) report on volunteer hours
 * On the application: 
-  * User (volunteer) provide private information .
-  * User (volunteer) report on volunteer meetings.
+  * User (volunteer) provide private information 
 * On the site:
-  * User (coordinator) provide private information  
-  * User (coordinator) collect the volunteer meetings reports and fill monthly reports 
+  * User (coordinator) provide private information 
+  * User (coordinator) collect the volunteer hours reports and fill monthly reports 
   * User permissions (Admin,coordinators) on the site
 ### Back-End
 * Data persistence using a Database on the application and the site
 * User permissions on the site
 ### System Limitations
-* Internet disconnection will cause losing of reports 
-* limitation of volunteers number's 
-* Supports only android OS and IOS 
+* 
+* 
 ### Performance and Reliability
-* The applications would be light and simple designed 
-* The applications will be easy to use    
-* The applications will be optimized for mobile (android & iPhone) devices and computer devices 
-* The applications would be consistent with the given information
+* The application would be light
+* The application will be optimized for mobile (android & iPhone) devices and computer devices 
+* The application would be consistent with the given information
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 # Glossary : 
@@ -90,7 +103,7 @@ The application will be built
 |   |   Term  |                       Description                |
 |---|---------|--------------------------------------------------|
 | 1 | Admin   |A user who in practice can add or remove coordinators in the site |
-| 2 |Coordinators|A user who in practice can edit the server stored information in the site and add/remove volunteers|
+| 2 |Coordinators|A user who in practice can edit the server stored information in the site|
 | 3 |Volunteers|A user who in practice can fill information in the application|
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
@@ -124,7 +137,6 @@ The application will be built
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
 |US4| Application | After the login the application give him to record the meeting and then the volunteer should fill the report and save the reports in the reports archive and send it at the end of the month to the coordinator|
 |US5| Site | After the login the coordinators can follow the volunteers reports and can accept/reject or remove volunteers ,browsing the volunteers profile and contact the volunteers if there are exception cases |
-|US6| exception cases|The volunteer can report over an exception cases and the coordinators receive live notification about the case |
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
