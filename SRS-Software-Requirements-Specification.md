@@ -15,15 +15,15 @@ For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt
 visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
  
 # Risks : 
-|   | Risk's type | Risk | Severity (1-3)| Probability (1-3) | Weight |Response /Prevention program|
-|---|-------------|------|---------------|-------------------|--------|----------------------------|
-|1  |Technology	|New Technology	|2	|1	|2	|Take an online Mean course Build Prototype|
-|2  |Resources	|Machines Breaking	|3	|2	|6	|Back up all data & progress here|
-|3  |Estimation	|Time Shortage	|3	|2	|6	|Expectations management with the client along the way, maintenance of realistic goals|
-|4  |Development	|Lack of coordination between group members	|3	|2      |6      |Medium
-|5  |Estimation	|Client lack of confidence in his desires and needs	|2	|1	|2	|We'll start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible|
-|6  |Development	|Lack of back-end support	|3	|1	|3	|Expectations management with the client, making sure they understand what needs to be done to keep the application running well after the end of development|
-|7  |Estimation	|Needs changed	|3	|2	|6	|Expectations management with the client, building a modular app so feasible changes could occur|
+|   | Risk's type | Risk | Severity (1-3)| Probability (1-3) |Response /Prevention program|
+|---|-------------|------|---------------|-------------------|----------------------------|
+|1  |Technology	|New Technology	|2	|1	|Take an online Mean course Build Prototype|
+|2  |Resources	|Machines Breaking	|3	|2	|Back up all data & progress in the github|
+|3  |Estimation	|Time Shortage	|3	|2	|Expectations management with the client along the way, maintenance of realistic goals|
+|4  |Development |Lack of coordination between group members	|3	|2      |Medium
+|5  |Estimation	|Client lack of confidence in his desires and needs	|2	|1	|We'll start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible|
+|6  |Development	|Lack of back-end support	|3	|1	|Expectations management with the client, making sure they understand what needs to be done to keep the application running well after the end of development|
+|7  |Estimation	|Needs changed	|3	|2	|Expectations management with the client, building a modular app so feasible changes could occur|
 
 
 # Table of Contents : 
@@ -107,7 +107,7 @@ The application works on the Android and IOS platforms with high level of graphi
 ## Actor and stakeholder Table
 |   | Actor |                 Interests                |
 |---|-------|----------------------------------------|
-| 1 | Admin | The person that add and delete coordinators and he exist in the cite use case   |  
+| 1 | Admin | The person that add and delete coordinators and he exist in the site use case   |  
 | 2 | Coordinator | The actual person to edit the database and collect information from it, add and delete Volunteers and he exist in the application use case  |
 | 3 | Volunteer | The person that fill reports on the volunteer hours on the application and he exist in the application use case|
 | 4 | Database | Holds all information regarding volunteers duration and information,including personal information on the volunteers and the coordinators and it exist in all the use cases|
@@ -117,44 +117,39 @@ The application works on the Android and IOS platforms with high level of graphi
 ## Main Use Case Diagrams
 <img width="600" src="https://i.imgur.com/AT0EBxS.jpg" alt="Main use case" border="0">
 
-
-# UC1: 
-|   | Use cases elements | Details |
-|---|--------------------|---------|
-|   | Name | browsing reports |
-|---| Brief Description | this use case collects all reports from any volunteer and shows them in a clear list. |
-|---| Actors | coordinator, volunteer and database.. |
-|---| Preconditions | the data (username and password) of the volunteer should be correct. |
-|---| Basic Flow  |  when the volunteer send his reports to the coordinator all the reports will be shown a clear list.|
-|---| Alternate Flows | if the volunteer hasn’t sent his report, nothing will be shown. |
-|---| Exception Flows | if the coordinator details were wrong, error message will be shown. |
-|---| Post Conditions | all the volunteers report list should be shown. |
-
-
-# UC2: 
-|   | Use cases elements | Details |
-|---|--------------------|---------|
-|---| Name | report page. |
-|---| Brief Description | this use case send report to the coordinator. |
-|---| Actors | coordinator, volunteer and database. |
-|---| Preconditions |the data (username and password) of the volunteer should be correct. |
-|---| Basic Flow  |  when the volunteer starts and ends his meeting he can attach information about the meeting immediately or give the option to edit later and then send to the coordinator. |
-|---| Alternate Flows | if the volunteer hasn’t clicked on the start button he should contact with the coordinator. |
-|---| Exception Flows |  if the volunteer details were wrong, error message will be shown. |
-|---| Post Conditions | the volunteer report should be sent. |
-
-
-
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 ## Application Use Case
 <img width="850" height="500" src="https://i.imgur.com/aeZZO09.jpg" alt="Application use case" border="0">
 
+# UC2: 
+| Use cases elements | Details |
+|--------------------|---------|
+| Name | report page. |
+| Brief Description | this use case send report to the coordinator. |
+| Actors | coordinator, volunteer and database. |
+| Preconditions |the data (username and password) of the volunteer should be correct. |
+| Basic Flow  |  when the volunteer starts and ends his meeting he can attach information about the meeting immediately or give the option to edit later and then send to the coordinator. |
+| Alternate Flows | if the volunteer hasn’t clicked on the start button he should contact with the coordinator. |
+| Exception Flows |  if the volunteer details were wrong, error message will be shown. |
+| Post Conditions | the volunteer report should be sent. |
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 ## Site Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
+
+# UC1: 
+| Use cases elements | Details |
+|--------------------|---------|
+| Name | browsing reports |
+| Brief Description | this use case collects all reports from any volunteer and shows them in a clear list. |
+| Actors | coordinator, volunteer and database.. |
+| Preconditions | the data (username and password) of the volunteer should be correct. |
+| Basic Flow  |  when the volunteer send his reports to the coordinator all the reports will be shown a clear list.|
+| Alternate Flows | if the volunteer hasn’t sent his report, nothing will be shown. |
+| Exception Flows | if the coordinator details were wrong, error message will be shown. |
+| Post Conditions | all the volunteers report list should be shown. |
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
