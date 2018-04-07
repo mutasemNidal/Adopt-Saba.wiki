@@ -67,13 +67,13 @@ The product we developed is divided into two parts and two development environme
 2. Mobile Application
 
 Which communicate through external databases (Google Or Godaddy Server) and SQL – Queries . 
-* **Part One Web Application:**
+1. **Part One Web Application:**
   * **The server side** We developed in the language of PHP 7.2.4 latest version released, we used the CodeIgniter Web Framework environment, which is open source that provided for development and updating in the future.
   * **Client side** We have developed in different languages   :
     1. HTML-5 in which we defined the structure and content of the pages.
     2. CSS to design HTML patterns.
     3. JavaScript We used there  two important libraries, JQuery and Angular, to make the pages of the application to be more dynamic and more simple according to the requirements of the owner of the organization, and to reach the professional level of UI & UX.
-* **Part two Mobile Application:**
+2. **Part two Mobile Application:**
 We developed the application in AngularJS mainly IONIC FRAMEWORK. 
 The application works on the Android and IOS platforms with high level of graphic design, according to the requirements of the organization manager and to be at the professional level of UI & UX .
  
