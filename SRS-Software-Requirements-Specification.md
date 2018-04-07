@@ -65,22 +65,24 @@ The developed application will allow coordinator to manage volunteers meeting re
 The application will be built 
 ### Front-End
 * On the application: 
-  * User (volunteer) provide private information 
-  * User (volunteer) report on volunteer hours
+  * User (volunteer) provide private information .
+  * User (volunteer) report on volunteer meetings.
 * On the site:
-  * User (coordinator) provide private information 
-  * User (coordinator) collect the volunteer hours reports and fill monthly reports 
+  * User (coordinator) provide private information  
+  * User (coordinator) collect the volunteer meetings reports and fill monthly reports 
   * User permissions (Admin,coordinators) on the site
 ### Back-End
 * Data persistence using a Database on the application and the site
 * User permissions on the site
 ### System Limitations
-* 
-* 
+* Internet disconnection will cause losing of reports 
+* limitation of volunteers number's 
+* Supports only android OS and IOS 
 ### Performance and Reliability
-* The application would be light
-* The application will be optimized for mobile (android & iPhone) devices and computer devices 
-* The application would be consistent with the given information
+* The applications would be light and simple designed 
+* The applications will be easy to use    
+* The applications will be optimized for mobile (android & iPhone) devices and computer devices 
+* The applications would be consistent with the given information
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 # Glossary : 
@@ -88,7 +90,7 @@ The application will be built
 |   |   Term  |                       Description                |
 |---|---------|--------------------------------------------------|
 | 1 | Admin   |A user who in practice can add or remove coordinators in the site |
-| 2 |Coordinators|A user who in practice can edit the server stored information in the site|
+| 2 |Coordinators|A user who in practice can edit the server stored information in the site and add/remove volunteers|
 | 3 |Volunteers|A user who in practice can fill information in the application|
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
@@ -122,6 +124,7 @@ The application will be built
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
 |US4| Application | After the login the application give him to record the meeting and then the volunteer should fill the report and save the reports in the reports archive and send it at the end of the month to the coordinator|
 |US5| Site | After the login the coordinators can follow the volunteers reports and can accept/reject or remove volunteers ,browsing the volunteers profile and contact the volunteers if there are exception cases |
+|US6| exception cases|The volunteer can report over an exception cases and the coordinators receive live notification about the case |
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
