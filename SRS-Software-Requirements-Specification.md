@@ -135,9 +135,12 @@ The application works on the Android and IOS platforms with high level of graphi
 |US2|New coordinators certificate |The admin give the new coordinator user name and password|
 |US3|Login to the site|When a coordinator tries to login in the site, they need to enter the user name and the password|
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
-|US4| Application | After the login the application give him to record the meeting and then the volunteer should fill the report and save the reports in the reports archive and send it at the end of the month to the coordinator|
+|US4| Application | After the login the application give the volunteer to record the meeting and then the volunteer should fill the report and save it in the archive and send it at the end of the month to the coordinator|
 |US5| Site | After the login the coordinators can follow the volunteers reports and can accept/reject or remove volunteers ,browsing the volunteers profile and contact the volunteers if there are exception cases |
 |US6| Exception cases|The volunteer can report the exception cases and the coordinator recieve live notification to handle the case|
+|US7| Send tips | The coordinators can send tips to their volunteer|
+|US8| Mobile application platform | The application must run in the two popular platforms android and IOS|
+|US9| Website platform |The website must run in the PC browser|
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
@@ -148,8 +151,6 @@ A Database that will include the users details, contact information and a list t
 
 ## Software Requirements
 * For the Site:
-  * Windows 7 or later 
-  * macOS 9 or later
   * Internet Browser
 * For the Application:
   * IOS 7 or later 
@@ -180,6 +181,7 @@ our project is divided for two parts :
 <a href="https://ibb.co/naYNpn"><img width="10%" src="https://thumb.ibb.co/naYNpn/6.jpg" alt="6" border="0"></a>
 
 # Client review
-The client surprised when he sew the prototype and told us that he didn't imagine it to be like this 
-
+The client surprised when he saw the prototype and told us that he didn't imagine it to be like this 
+<img width="10%" src="https://i.imgur.com/4nDg0Hz.png" alt="7" border="0">
+<img width="10%" src="https://i.imgur.com/PTRmLin.png" alt="7" border="0">
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
