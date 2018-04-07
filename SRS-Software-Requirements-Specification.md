@@ -51,7 +51,7 @@ we will offer to the client to buy better server .
 * [Other non functional requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#other-non-functional-requirements)
   * [Hardware Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#hardware-requirements)
   * [Software Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#software-requirements)
-  * Additional Requirements
+  * [Additional Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#additional_requirements)
 * [User Interface Prototype](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-interface-prototype)
 * [Client review](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#client-review)
 
@@ -121,7 +121,7 @@ The application works on the Android and IOS platforms with high level of graphi
 <img width="600" src="https://i.imgur.com/AT0EBxS.jpg" alt="Main use case" border="0">
 
 ## Application Use Case
-<img width="850" height="500" src="https://i.imgur.com/qZLqc6N.jpg" alt="Application use case" border="0">
+<img width="850" height="500" src="https://i.imgur.com/aeZZO09.jpg" alt="Application use case" border="0">
 
 ## Site Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
