@@ -137,8 +137,7 @@ The application works on the Android and IOS platforms with high level of graphi
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
 |US4| Application | After the login the application give him to record the meeting and then the volunteer should fill the report and save the reports in the reports archive and send it at the end of the month to the coordinator|
 |US5| Site | After the login the coordinators can follow the volunteers reports and can accept/reject or remove volunteers ,browsing the volunteers profile and contact the volunteers if there are exception cases |
-|US6| Exception cases|The volunteer can report the exception cases and the coordinator recieve live notification to 
-  handle the case|
+|US6| Exception cases|The volunteer can report the exception cases and the coordinator recieve live notification to handle the case|
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
