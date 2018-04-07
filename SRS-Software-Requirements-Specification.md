@@ -110,18 +110,39 @@ The application works on the Android and IOS platforms with high level of graphi
 ## Main Use Case Diagrams
 <img width="600" src="https://i.imgur.com/AT0EBxS.jpg" alt="Main use case" border="0">
 
+
 # UC1: 
-|   | Use cases elements | Details | 
-|---|-------------|------|
-|---|-------------|------|
-|---|-------------|------|
-|---|-------------|------|
+|   | Use cases elements | Details |
+|---|--------------------|---------|
+|   | Name | browsing reports |
+|---| Brief Description | this use case collects all reports from any volunteer and shows them in a clear list. |
+|---| Actors | coordinator, volunteer and database.. |
+|---| Preconditions | the data (username and password) of the volunteer should be correct. |
+|---| Basic Flow  |  when the volunteer send his reports to the coordinator all the reports will be shown a clear list.|
+|---| Alternate Flows | if the volunteer hasn’t sent his report, nothing will be shown. |
+|---| Exception Flows | if the coordinator details were wrong, error message will be shown. |
+|---| Post Conditions | all the volunteers report list should be shown. |
+
+
+# UC2: 
+|   | Use cases elements | Details |
+|---|--------------------|---------|
+|---| Name | report page. |
+|---| Brief Description | this use case send report to the coordinator. |
+|---| Actors | coordinator, volunteer and database. |
+|---| Preconditions |the data (username and password) of the volunteer should be correct. |
+|---| Basic Flow  |  when the volunteer starts and ends his meeting he can attach information about the meeting immediately or give the option to edit later and then send to the coordinator. |
+|---| Alternate Flows | if the volunteer hasn’t clicked on the start button he should contact with the coordinator. |
+|---| Exception Flows |  if the volunteer details were wrong, error message will be shown. |
+|---| Post Conditions | the volunteer report should be sent. |
+
 
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 ## Application Use Case
 <img width="850" height="500" src="https://i.imgur.com/aeZZO09.jpg" alt="Application use case" border="0">
+
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
