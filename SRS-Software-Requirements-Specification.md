@@ -14,7 +14,7 @@ For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt
 # Related Documents : 
 Visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
 
-For information in Hebrew enter [here]()
+For information in Hebrew enter [here](https://drive.google.com/open?id=12xhCzl1hKKChL8Hjabdt2-haNZNQrYTZ)
 
 # Risks : 
 |   | Risk's type | Risk | Severity (1-3)| Probability (1-3) |Response /Prevention program|
