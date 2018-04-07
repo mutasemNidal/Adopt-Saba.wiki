@@ -144,10 +144,8 @@ The application works on the Android and IOS platforms with high level of graphi
 # Other non functional requirements
 
 ## Hardware Requirements
-* For the Site:
-  * PC or MAC 
-* For the Application:
-  * iPhone or Android SmartPhone
+A Database that will include the users details, contact information and a list that contains the volunteers reports. The users will logon using a device that supports a web applications.
+
 ## Software Requirements
 * For the Site:
   * Windows 7 or later 
@@ -158,6 +156,9 @@ The application works on the Android and IOS platforms with high level of graphi
   * Android 5 or later 
 
 ## Additional Requirements
+* User friendly interface
+* Easy to use for technical and non-technical audience
+* Protect sensitive user information 
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
