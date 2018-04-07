@@ -182,7 +182,7 @@ our project is divided for two parts :
 
 # Client review
 The client surprised when he saw the prototype and told us that he didn't imagine it to be like this 
-<a href="https://i.imgur.com/4nDg0Hz.png"><img width="10%" src="https://i.imgur.com/4nDg0Hz.png" alt="7" border="0"></a>
-<a href="https://i.imgur.com/PTRmLin.png"><img width="10%" src="https://i.imgur.com/PTRmLin.png" alt="7" border="0"></a>
+<a href="https://i.imgur.com/4nDg0Hz.png"><img width="15%" src="https://i.imgur.com/4nDg0Hz.png" alt="7" border="0"></a>
+<a href="https://i.imgur.com/PTRmLin.png"><img width="15%" src="https://i.imgur.com/PTRmLin.png" alt="7" border="0"></a>
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
