@@ -122,7 +122,6 @@ The application works on the Android and IOS platforms with high level of graphi
 ## Application Use Case
 <img width="850" height="500" src="https://i.imgur.com/aeZZO09.jpg" alt="Application use case" border="0">
 
-# UC2: 
 | Use cases elements | Details |
 |--------------------|---------|
 | Name | report page. |
@@ -139,7 +138,6 @@ The application works on the Android and IOS platforms with high level of graphi
 ## Site Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
 
-# UC1: 
 | Use cases elements | Details |
 |--------------------|---------|
 | Name | browsing reports |
