@@ -56,12 +56,13 @@ we will offer to the client to buy better server .
 * [Client review](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#client-review)
 
 # Introduction : 
-Adopt-grandfather project aims to ease the loneliness of the elderly in the community and strengthen their sense of independence, through contact with student volunteers. The duo meets once a week in the elderly home, the content of the meetings varies according to the participants' interests. Our next step is to build an application that will allow volunteers to Write down their details in order to register for the program and specify the contents of the meeting with the elderly. We will transfer the details to the coordinators' interface so that they will check the details they had received and then submit final reports to the manager.
+Adopt-Saba project aims to ease the loneliness of the elderly in the community and strengthen their sense of independence, through contact with student volunteers. The duo meets once a week in the elderly home, the content of the meetings varies according to the participants' interests. Our next step is to build an application that will allow volunteers to Write down their details in order to register for the program and specify the contents of the meeting with the elderly. We will transfer the details to the coordinators' interface so that they will check the details they had received and then submit final reports to the manager.
 
 ## Goal : 
-The developed application will allow coordinator to manage volunteers and volunteers hours in an easy way, allow volunteers to reporting on volunteer hours in an easy way.
+The developed application will allow coordinator to manage volunteers meeting reports in an easy way, allow volunteers to report about the meetings in an easy way.
+
 ## Scope : 
-The application will be designed in Server-Client model.
+The application will be built 
 ### Front-End
 * On the application: 
   * User (volunteer) provide private information 
