@@ -17,6 +17,13 @@ visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Incept
 # Risks : 
 |   | Risk's type | Risk | Severity (1-3)| Probability (1-3) | Weight |Response /Prevention program|
 |---|-------------|------|---------------|-------------------|--------|----------------------------|
+|1  |Technology	|New Technology	|2	|1	|2	|Take an online Mean course Build Prototype|
+|2  |Resources	|Machines Breaking	|3	|2	|6	|Back up all data & progress here|
+|3  |Estimation	|Time Shortage	|3	|2	|6	|Expectations management with the client along the way, maintenance of realistic goals|
+|4  |Development	|Lack of coordination between group members	|3	|2      |6      |Medium
+|5  |Estimation	|Client lack of confidence in his desires and needs	|2	|1	|2	|We'll start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible|
+|6  |Development	|Lack of back-end support	|3	|1	|3	|Expectations management with the client, making sure they understand what needs to be done to keep the application running well after the end of development|
+|7  |Estimation	|Needs changed	|3	|2	|6	|Expectations management with the client, building a modular app so feasible changes could occur|
 
 
 # Table of Contents : 
