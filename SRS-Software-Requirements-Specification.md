@@ -15,23 +15,9 @@ For more information visit our [Team Page](https://github.com/mutasemNidal/Adopt
 visit [Project Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning) to see project planning
  
 # Risks : 
-## Lack of experience :
-In development environment - team global meeting to make sure all team members can manage and develop in the chosen environment (if not will program in pairs till comfortable alone) or small exercise for experience.
+|   | Risk's type | Risk | Severity (1-3)| Probability (1-3) | Weight |Response /Prevention program|
+|---|-------------|------|---------------|-------------------|--------|----------------------------|
 
-## Team Collaboration :
-before starting a sprint will do a fast members meeting and divide the missions according to preference and skill of every member.
-
-## Bigger project then expected (Limited time) :
-In the meeting with the client we will discuss project's priorities and develop in release cycles (the client will have a release, with the desired Priorities) so the less important elements will be missed.
-
-## Requirements Inflation :
-Constant involvement of customers and developers.
-
-## The client is not sure about his final product :
-We will reach a compromise with the client .
-
-## The server will collapse with large amount of users :
-we will offer to the client to buy better server .
 
 # Table of Contents : 
 * [Introduction](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#introduction-)
