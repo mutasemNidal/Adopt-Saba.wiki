@@ -116,10 +116,11 @@ The application will be designed in Server-Client model.
 |   |   Story |                       Description                |
 |---|---------|--------------------------------------------------|
 |US1|New volunteer certificate |When a volunteer tries to register in the application, they need to identify themselves And approved by coordinators|
-|US2|New coordinators certificate |When a coordinator tries to register in the site, they need to identify themselves And approved by the admin|
+|US2|New coordinators certificate |The admin give the new coordinator user name and password|
 |US3|Login to the site|When a coordinator tries to login in the site, they need to enter the user name and the password|
 |US4|Login to the application|When a volunteer tries to login in the site, they need to enter the user name and the password|
-|#|to be continue | later .....|
+|US4| Application | After the login the application give him to record the meeting and then the volunteer should fill the report and save the reports in the reports archive and send it at the end of the month to the coordinator|
+|US5| Site | After the login the coordinators can follow the volunteers reports and can accept/reject or remove volunteers ,browsing the volunteers profile and contact the volunteers if there are exception cases |
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
