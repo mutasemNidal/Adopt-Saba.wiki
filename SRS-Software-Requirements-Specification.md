@@ -37,7 +37,7 @@ For information in Hebrew enter [here](https://drive.google.com/open?id=12xhCzl1
     * [System Limitations](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#system-limitations)
     * [Performance and Reliability](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#performance-and-reliability)
   * [Glossary](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#glossary-)
-* [Use Cases](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#use-cases)
+* [Use Cases](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#use-cases-)
   * [Actor & Stakeholder Table](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#actor-and-stakeholder-table)
   * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#main-use-case-diagrams)
   * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#application-use-case)
