@@ -188,6 +188,7 @@ A Database that will include the users details, contact information and a list t
 * Easy to use for technical and non-technical audience
 * Protect sensitive user information 
 * The colors of the application UI should be customized according to their [website](https://www.ametzsaba.org/)
+
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 # User Interface Prototype
