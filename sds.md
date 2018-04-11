@@ -53,3 +53,12 @@ the coordinators panel will supply a dedicated features that includes:
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
 ## Behaviour: State Diagrams
 ![state chart](https://github.com/mutasemNidal/Adopt-Saba/blob/master/report%20state%20chart%20-%20Page%201.png)
+# Persistence
+# Non-functional Requirements
+* The mobile app run in two platforms Android & IOS as required.
+* only the coordinator can submit the volunteer sign up as required .
+* the language of the app is English as required.
+* Unique key ID number.
+* the coordinator see a sum of the hours of volunteer meetings by month.
+
+
