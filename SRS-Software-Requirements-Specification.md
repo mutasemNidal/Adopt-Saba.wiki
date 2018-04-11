@@ -134,7 +134,7 @@ The application works on the Android and IOS platforms with high level of graphi
 | Brief Description | this use case send report to the coordinator. |
 | Actors | coordinator, volunteer and database. |
 | Preconditions |the data (username and password) of the volunteer should be correct. |
-| Basic Flow  |  when the volunteer starts and ends his meeting he can attach information about the meeting immediately or give the option to edit later and then send to the coordinator. |
+| Basic Flow  |  * The volunteer click on record button , The timer start counting <br> * During the meet he can attach pictures To the Report  <br>* When the Meeting end, The volunteer click on Finish button after that will appear form box <br> * He have to  fill the fields and answer the form questions . <br> * Then click on send button the report saved in database and sent to his coordinator  |
 | Alternate Flows | if the volunteer hasn’t clicked on the start button he should contact with the coordinator. |
 | Exception Flows |  if the volunteer details were wrong, error message will be shown. |
 | Post Conditions | the volunteer report should be sent. |
