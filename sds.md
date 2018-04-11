@@ -51,3 +51,4 @@ the coordinators panel will supply a dedicated features that includes:
 ![class diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/diagram.png)
 ## CRC Diagram
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
+## Behaviour: State Diagrams
