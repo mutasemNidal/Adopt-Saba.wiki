@@ -22,19 +22,22 @@ In this document you will find several diagrams: Deployment diagram,Class diagra
 |4|Management|High|coordinators will be able to monitor the activities of all the volunteers in a meeting and remove volunteers if needed|
 |4|App usage |Medium |Keeping user experience simple|
 |5|Message system |Low| allow the volunteer to send message to his coordinator|
-Main Product Features 
+### Main Product Features 
 1. Sign up to the app as an volunteer.
 
 The volunteers will be able to sign up to the service and the and the admin will accept there requests by this way we will guard our up from foreign users.
 the volunteers panel will supply a dedicated features that includes:
 * report meeting with the grandfather.
 * attach photos of the meeting.
-* send notifications  to his coordinator in An exceptional event
+* send notifications  to his coordinator in An exceptional event.
+
 2.coordinators panel 
+
 the coordinators panel will supply a dedicated features that includes:
 * Add, Edit or delete a volunteer to/from the DB and specify it's specializations.
 * receive notifications from all volunteers.
 * display the reports of all the volunteers by month .
+
 3.Admin panel
 * the admin can add or delete coordinators to the service.
 * display the reports by month for all area .
