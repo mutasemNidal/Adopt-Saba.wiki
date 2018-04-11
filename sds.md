@@ -31,14 +31,14 @@ the volunteers panel will supply a dedicated features that includes:
 * attach photos of the meeting.
 * send notifications  to his coordinator in An exceptional event.
 
-2.coordinators panel 
+2. coordinators panel 
 
 the coordinators panel will supply a dedicated features that includes:
 * Add, Edit or delete a volunteer to/from the DB and specify it's specializations.
 * receive notifications from all volunteers.
 * display the reports of all the volunteers by month .
 
-3.Admin panel
+3. Admin panel
 * the admin can add or delete coordinators to the service.
 * display the reports by month for all area .
 
