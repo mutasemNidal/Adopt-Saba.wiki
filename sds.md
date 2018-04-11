@@ -46,3 +46,6 @@ the coordinators panel will supply a dedicated features that includes:
 * [Risk Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#risks)
 * [user manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
 * [SRS ](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
+# UML Modeling
+## Class Diagram
+![class diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/diagram.png)
