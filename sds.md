@@ -8,7 +8,38 @@ The goals of design page are:
 * Preparation for the realization of our software.
 * Help us to split the tasks of the implementation between team members.
 * Checking correctness of software design.
-* Save coding cumbersome
-* Realizing preparation clearly code
+* Risk table and demands chart prioritizing.
+* Realizing preparation clearly code.
 * Focus on the developments we should think about in advance, before we start coding.
+
 In this document you will find several diagrams: Deployment diagram,Class diagram and state chart.
+### Capabilities
+|   | Ability | Risk | Description |
+|---|---------|------|---------------|
+|1|Lack of database|High|Offering a free database or using an existing one|
+|2|Creating new contact	|High|Making sure that the database is usable|
+|3|Generate GUI	|High|Creating GUI that will be easy to use and clear to understand|
+|4|Management|High|coordinators will be able to monitor the activities of all the volunteers in a meeting and remove volunteers if needed|
+|4|App usage |Medium |Keeping user experience simple|
+|5|Message system |Low| allow the volunteer to send message to his coordinator|
+Main Product Features 
+1. Sign up to the app as an volunteer.
+
+The volunteers will be able to sign up to the service and the and the admin will accept there requests by this way we will guard our up from foreign users.
+the volunteers panel will supply a dedicated features that includes:
+* report meeting with the grandfather.
+* attach photos of the meeting.
+* send notifications  to his coordinator in An exceptional event
+2.coordinators panel 
+the coordinators panel will supply a dedicated features that includes:
+* Add, Edit or delete a volunteer to/from the DB and specify it's specializations.
+* receive notifications from all volunteers.
+* display the reports of all the volunteers by month .
+3.Admin panel
+* the admin can add or delete coordinators to the service.
+* display the reports by month for all area .
+
+# Related Documentation
+* [Risk Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#risks)
+* [user manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
+* [SRS ](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
