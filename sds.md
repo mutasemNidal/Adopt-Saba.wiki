@@ -43,7 +43,7 @@ the coordinators panel will supply a dedicated features that includes:
 * display the reports by month for all area .
 
 # Related Documentation
-* [Risk Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#risks)
+* [Risk Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#risks-)
 * [user manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
 * [SRS ](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
 # UML Modeling
