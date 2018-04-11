@@ -62,3 +62,14 @@ the coordinators panel will supply a dedicated features that includes:
 * the coordinator see a sum of the hours of volunteer meetings by month.
 # Initial Test Plan (optional)
 In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
+* Accessing from different Mobile Phones .
+* creating dummy accounts and check the behavior the application.
+* After insert a new volunteers to the BD there is a need to verify that all data was fully and correctly uploaded.
+* check Add and remove volunteers by the coordinator.
+* Creating a genuine report that reflects the correct information.
+* Check the availability of push notifications by sending Exceptional event and attendance form submit.
+* Build prototype sketch and present it to the client
+* Testing the application with the client framework
+* Test the database by trying to save a lot of information and see how we maintain it effectively.
+
+ 
