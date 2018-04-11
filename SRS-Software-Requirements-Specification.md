@@ -114,7 +114,7 @@ The application works on the Android and IOS platforms with high level of graphi
 | 1 | Admin | The person that add and delete coordinators and he exist in the site use case   |  
 | 2 | Coordinator | The actual person to edit the database and collect information from it, add and delete Volunteers and he exist in the application use case  |
 | 3 | Volunteer | The person that fill reports on the volunteer hours on the application and he exist in the application use case|
-| 4 | Database | Holds all information regarding volunteers duration and information,including personal information on the volunteers and the coordinators and it exist in all the use cases|
+| 4 | Database service | Holds all information regarding volunteers duration and information,including personal information on the volunteers and the coordinators and it exist in all the use cases|
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
