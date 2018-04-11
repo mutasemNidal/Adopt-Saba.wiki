@@ -123,7 +123,7 @@ The application works on the Android and IOS platforms with high level of graphi
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
-##Mobile Application Use Case
+## Mobile Application Use Case
 <a href="https://image.ibb.co/kLU4Zx/useCase.png">
 <img width="600" height="auto" src="https://image.ibb.co/kLU4Zx/useCase.png" alt="Application use case" border="0">
 </a>
