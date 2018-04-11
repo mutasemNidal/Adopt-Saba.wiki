@@ -141,7 +141,7 @@ The application works on the Android and IOS platforms with high level of graphi
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
-## Site Use Case
+## Reports Storage Use Case
 <img src="https://i.imgur.com/IgHlWlZ.jpg" alt="Website use case" border="0">
 
 | Use cases elements | Details |
