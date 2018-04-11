@@ -124,7 +124,7 @@ The application works on the Android and IOS platforms with high level of graphi
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
 
 ## Application Use Case
-<img width="850" height="500" src="https://i.imgur.com/aeZZO09.jpg" alt="Application use case" border="0">
+<img width="850" height="500" src="https://image.ibb.co/ef5Q7H/Blank_Diagram_Page_1.png" alt="Application use case" border="0">
 
 | Use cases elements | Details |
 |--------------------|---------|
@@ -210,7 +210,7 @@ our project is divided for two parts :
 
 # Client review
 The client surprised when he saw the prototype and told us that he didn't imagine it to be like this 
-<a href="https://i.imgur.com/4nDg0Hz.png"><img width="25%" src="https://i.imgur.com/4nDg0Hz.png" alt="7" border="0"></a>
-<a href="https://i.imgur.com/B6HLF3c.jpg"><img width="25%" src="https://i.imgur.com/B6HLF3c.jpg" alt="7" border="0"></a>
+<a href="https://i.imgur.com/4nDg0Hz.png"><img width="250px" src="https://i.imgur.com/4nDg0Hz.png" alt="7" border="0"></a>
+<a href="https://i.imgur.com/B6HLF3c.jpg"><img width="250px" src="https://i.imgur.com/B6HLF3c.jpg" alt="7" border="0"></a>
 
 [to the contents](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#table-of-contents-)
