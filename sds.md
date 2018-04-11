@@ -60,5 +60,5 @@ the coordinators panel will supply a dedicated features that includes:
 * the language of the app is English as required.
 * Unique key ID number.
 * the coordinator see a sum of the hours of volunteer meetings by month.
-
-
+# Initial Test Plan (optional)
+In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
