@@ -17,15 +17,15 @@ In this document you will find several diagrams: Deployment diagram,Class diagra
 |   | Ability | Risk | Description |
 |---|---------|------|---------------|
 |1|Lack of database|High|Offering a free database or using an existing one|
-|2|Creating new contact	|High|Making sure that the database is usable|
-|3|Generate GUI	|High|Creating GUI that will be easy to use and clear to understand|
+|2|Creating new volunteer or coordinator|High|Making sure that the database is usable|
+|3|Generate UI & UX |High|Creating UI & UX  that will be simple and  easy .|
 |4|Management|High|coordinators will be able to monitor the activities of all the volunteers in a meeting and remove volunteers if needed|
 |4|App usage |Medium |Keeping user experience simple|
-|5|Message system |Low| allow the volunteer to send message to his coordinator|
+|5|Message system |Low| allow the volunteer to send exception message to his coordinator|
 ### Main Product Features 
-1. Sign up to the app as an volunteer.
+1. volunteer panel.
 
-The volunteers will be able to sign up to the service and the and the admin will accept there requests by this way we will guard our up from foreign users.
+The volunteers will be able to sign up to the service  and the admin will accept there requests by this way we will guard our App from foreign users.
 the volunteers panel will supply a dedicated features that includes:
 * report meeting with the grandfather.
 * attach photos of the meeting.
