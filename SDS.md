@@ -56,6 +56,15 @@ the coordinators panel will supply a dedicated features that includes:
 ## Behaviour: State Diagrams
 ![state chart](https://image.ibb.co/je8Z2S/report_state_chart.png)
 # Persistence
+<b>WebServer</b>
+* unzip the CodeIgniter files ( folders , css , html , php , js )
+* upload the unzipped files to the php server (godady)
+* files type is with extensions ( .php , .js , .css ,.html )
+
+<b>MobileServer</b>
+* minify the ionic source and remove the debugging capabilities from the APK
+* after minify upload the minimized files to firebase  
+* in the fireBase the app saved as apk file
 # Non-functional Requirements
 * The mobile app run in two platforms Android & IOS as required.
 * only the coordinator can submit the volunteer sign up as required .
