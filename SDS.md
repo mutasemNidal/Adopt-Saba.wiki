@@ -52,7 +52,7 @@ the coordinators panel will supply a dedicated features that includes:
 ## CRC Diagram
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
 ## Behaviour: State Diagrams
-![state chart](https://github.com/mutasemNidal/Adopt-Saba/blob/master/report%20state%20chart%20-%20Page%201.png)
+![state chart](https://image.ibb.co/je8Z2S/report_state_chart.png)
 # Persistence
 # Non-functional Requirements
 * The mobile app run in two platforms Android & IOS as required.
