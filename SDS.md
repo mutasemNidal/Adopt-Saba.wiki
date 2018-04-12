@@ -49,6 +49,8 @@ the coordinators panel will supply a dedicated features that includes:
 # UML Modeling
 ## Class Diagram
 ![class diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/diagram.png)
+## Deployment Diagram
+![Deployment diagram](https://image.ibb.co/ezNVRn/deployment_Diagram.png)
 ## CRC Diagram
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
 ## Behaviour: State Diagrams
