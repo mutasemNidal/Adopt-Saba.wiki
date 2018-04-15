@@ -48,7 +48,7 @@ the coordinators panel will supply a dedicated features that includes:
 * [SRS ](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
 # UML Modeling
 ## Class Diagram
-![class diagram](https://image.ibb.co/bXoOj7/class_diagram_4.png)
+![class diagram](https://image.ibb.co/cDfxBn/class_diagram_5.png)
 ## Deployment Diagram
 ![Deployment diagram](https://image.ibb.co/ezNVRn/deployment_Diagram.png)
 ## CRC Diagram
