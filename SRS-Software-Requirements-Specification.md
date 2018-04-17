@@ -157,7 +157,9 @@ The application works on the Android and IOS platforms with high level of graphi
 | Brief Description | this use case collects all reports from any volunteer and shows them in a clear list. |
 | Actors | coordinator, volunteer and database.. |
 | Preconditions | the data (username and password) of the volunteer should be correct. |
-| Basic Flow  |  when the volunteer send his reports to the coordinator all the reports will be shown a clear list.|
+| Basic Flow  |  * The coordinator click on browse report button.
+                 * then list of the coordinator volunteers shown.
+                 * and the coordinator can click on any volunteer to see the reports.   |
 | Alternate Flows | if the volunteer hasn’t sent his report, nothing will be shown. |
 | Exception Flows | if the coordinator details were wrong, error message will be shown. |
 | Post Conditions | all the volunteers report list should be shown. |
