@@ -31,7 +31,7 @@ In our group, you are invited to look at our team page and see that we are all e
  * ### Total Estimation
 
  * ### Screen shots
-<img src="https://i.imgur.com/9FgBIRl.jpg" width=100%>
+<img src="https://i.imgur.com/9FgBIRl.jpg" width=100% height=50%>
 
 ## Documentation
 
