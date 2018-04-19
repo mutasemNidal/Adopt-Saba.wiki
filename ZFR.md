@@ -2,15 +2,15 @@
 
 ## Content 
 
-1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR/#relevant-links)
-2. [Iteration Goals]()
-3. [Team Roles]()
-4. [Task Management]()
-5. [Documentation]()
-6. [Meeting Summaries]()
-7. [Retrospective]()
-8. [Process, Methods & Tools]()
-9. [Next Iteration Planning]()
+1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#relevant-links)
+2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-goals)
+3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#team-roles)
+4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#task-management)
+5. [Documentation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#documentation)
+6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
+7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
+8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#process,-Methods-&-tools)
+9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#Next-Iteration-Planning)
 
 ## Relevant links:
 1. [Issues](https://github.com/mutasemNidal/Adopt-Saba/issues)
