@@ -28,10 +28,10 @@ In our group, you are invited to look at our team page and see that we are all e
 ## Task Management
 [Issues](https://github.com/mutasemNidal/Adopt-Saba/issues)
 [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
- * Total Estimation
+ * ### Total Estimation
 
- * Screen shots
-<img src="https://imgur.com/a/YRUL1.png" width=100%>
+ * ### Screen shots
+<img src="https://i.imgur.com/9FgBIRl.jpg" width=100%>
 
 ## Documentation
 
