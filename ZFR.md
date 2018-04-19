@@ -1,5 +1,17 @@
 # Iteration 0 - Zero Feature Release
 
+## Content 
+
+1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR/#relevant-links)
+2. [Iteration Goals]()
+3. [Team Roles]()
+4. [Task Management]()
+5. [Documentation]()
+6. [Meeting Summaries]()
+7. [Retrospective]()
+8. [Process, Methods & Tools]()
+9. [Next Iteration Planning]()
+
 ## Relevant links:
 1. [Issues](https://github.com/mutasemNidal/Adopt-Saba/issues)
 2. [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
