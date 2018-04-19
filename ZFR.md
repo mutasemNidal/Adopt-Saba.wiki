@@ -6,6 +6,8 @@
 2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-goals)
 3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#team-roles)
 4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#task-management)
+    * [Total Estimation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#total-estimation)
+    * [Screen shots](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#screen-shots)
 5. [Documentation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#documentation)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
@@ -25,3 +27,22 @@ This ZFR help us to start "getting into business" and know how everything done.
 ## Team Roles:
 In our group, you are invited to look at our team page and see that we are all experienced in the different languages ​​and skills, so this time we decided to divide the work regrading on the abilities of every member,and the representative regrading professional inquires in front of our organization is [Abed Akhras](https://github.com/abedakhras).
 
+## Task Management
+
+ * links to issues and boards
+ * Total Estimation
+ * Screen shots
+
+## Documentation
+
+ * Relevant docs. diagrams
+
+## Meeting Summaries
+
+## Retrospective
+
+## Process, Methods & Tools
+
+## Next Iteration Planning
+
+ * Link to Iter1-MVP-XXX page
