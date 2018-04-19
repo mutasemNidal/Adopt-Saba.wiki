@@ -51,6 +51,14 @@ the coordinators panel will supply a dedicated features that includes:
 ![class diagram](https://image.ibb.co/cDfxBn/class_diagram_5.png)
 ## Deployment Diagram
 ![Deployment diagram](https://image.ibb.co/ezNVRn/deployment_Diagram.png)
+
+|   | Part | Description | Connection |
+|---|---------|------|---------------|
+|1|<b>WebServer</b>|Our application is installed on a server. Its core is MVC. This section is designed to manage the data that comes to devices from the databases and vice versa . <br/> <br/> <b>  *Execution environment :</b> is php mainly Codeigniter Framework <br> <b> *File Extension :</b> is (index.php , javascript.js , file.html , style.css )| <b>connected to the DataBase</b> by IP/TCP connection <br/><b> connected to the client device </b> by HTTP request (AJAX)  |
+|2|<b>DataBase</b>|its a base to save the required data of our project  | <b> WebServer connected Database </b> by TCP/IP <br/> <b>*Server type :</b> MariaDB <br/> <b>*Server charset:</b> UTF-8 Unicode (utf8) |
+|3| <b> WebBrowser <b> | This section is intended for coordinators & Admin <br> they can access the webserver interface by this device  . <br/><br/> <b>  *Execution environment :</b> any Type of Browser (chorm , explorer , fireFox or etc ..) | This device connected by HTTP with  WebServer |
+|4| <b> Mobile <b>| This section is intended for volunteers </br> they can access the webserver interface by this device  . </br><br/><br/> <b>  *Execution environment : Andriod Or ios .</b> <br> <b> *File Extension :</b> .apk  | This device connected by HTTP with  WebServer | 
+
 ## CRC Diagram
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
 ## Behaviour: State Diagrams
