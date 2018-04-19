@@ -62,6 +62,8 @@ the coordinators panel will supply a dedicated features that includes:
 ## CRC Diagram
 ![CRC Diagram](https://github.com/mutasemNidal/Adopt-Saba/blob/master/CRC%20Maker-page-001.jpg)
 ## Behaviour: State Diagrams
+This state Diagram describes how users can use our Application 
+Such as registration, login, meeting documentation, etc.
 ![state chart](https://image.ibb.co/je8Z2S/report_state_chart.png)
 # Persistence
 ![state chart](https://github.com/mutasemNidal/Adopt-Saba/blob/master/diagram.png)
