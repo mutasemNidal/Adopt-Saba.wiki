@@ -28,14 +28,18 @@ In our group, you are invited to look at our team page and see that we are all e
 ## Task Management
 [Issues](https://github.com/mutasemNidal/Adopt-Saba/issues)
 [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
+
  * ### Total Estimation
 
  * ### Screen shots
-<img src="https://i.imgur.com/9FgBIRl.jpg" width=100% height=50%>
+<img src="https://i.imgur.com/9FgBIRl.jpg" width="400px" height="600px" style="float:left;">
+<img src="https://i.imgur.com/g9LfYnN.jpg" width="400px" height="600px" style="float:right;">
+<img src="https://i.imgur.com/043uIpB.jpg" width="400px" height="600px" style="float:left;">
+<img src="https://i.imgur.com/jpU7GlB.jpg" width="400px" height="600px" style="float:right;">
 
 ## Documentation
-
- * Relevant docs. diagrams
+[SRS](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
+[SDS](https://github.com/mutasemNidal/Adopt-Saba/wiki/SDS)
 
 ## Meeting Summaries
 
