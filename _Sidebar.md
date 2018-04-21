@@ -2,7 +2,7 @@
 * [Team page](https://github.com/mutasemNidal/Adopt-Saba/wiki/Team-Page)
 * Planning
   * [Planing Inception](https://github.com/mutasemNidal/Adopt-Saba/wiki/Inception-Planning)
-  * [Specification Software requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
+  * [Software requirements Specification](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
   * [Software Design Specification](https://github.com/mutasemNidal/Adopt-Saba/wiki/SDS)
 * User Manuals
   * [Developer Manual]()
