@@ -8,6 +8,7 @@
 4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#task-management)
     * [Total Estimation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#total-estimation)
     * [Screen shots](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#screen-shots)
+5. [User Stories](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#user-stories)
 5. [Documentation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#documentation)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
@@ -45,7 +46,7 @@ estimation for each iteration by [milestones](https://github.com/mutasemNidal/Ad
 </div>
 
 ## User Stories:
-to see the user story click [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-stories)
+To see the user story click [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-stories)
 
 ## Documentation
 1. To see SRS page enter [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
