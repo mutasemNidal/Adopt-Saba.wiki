@@ -58,9 +58,10 @@ To see the user story click [here](https://github.com/mutasemNidal/Adopt-Saba/wi
 ## Meeting Summaries
 In this session we distribute roles of team members, and open a progress table to track project tasks. each meeting summary and reviews can be found in the respective iteration documentation page on the wiki starting from the first iteration.
 
-## Retrospective
-
 ## Process, Methods & Tools
+We are using Visual Studio to write the code.<br>
+We will use GoDaddy servers for the database.<br>
+We using ionic platform to write application that work into android and IOS devises.<br>
 
 ## Next Iteration Planning
  Click [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP) to see our next iteration.
