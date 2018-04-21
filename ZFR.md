@@ -32,14 +32,18 @@ In our group, you are invited to look at our team page and see that we are all e
  * ### Total Estimation
 
  * ### Screen shots
+<div>
 <img src="https://i.imgur.com/9FgBIRl.jpg" width="400px" height="600px" style="float:left;">
 <img src="https://i.imgur.com/g9LfYnN.jpg" width="400px" height="600px" style="float:right;">
-<img src="https://i.imgur.com/043uIpB.jpg" width="400px" height="600px" style="float:left;">
-<img src="https://i.imgur.com/jpU7GlB.jpg" width="400px" height="600px" style="float:right;">
+</div>
+<div>
+<img src="https://i.imgur.com/6mGN1Sh.jpg" width="400px" height="600px" style="float:left;">
+<img src="https://i.imgur.com/jqU7GlB.jpg" width="400px" height="600px" style="float:right;">
+</div>
 
 ## Documentation
-[SRS](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
-[SDS](https://github.com/mutasemNidal/Adopt-Saba/wiki/SDS)
+1. To see SRS page enter [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
+2. To see SDS page enter [here](https://github.com/mutasemNidal/Adopt-Saba/wiki/SDS)
 
 ## Meeting Summaries
 
