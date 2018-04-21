@@ -29,8 +29,8 @@ ZFR document describes which missions we already did and which missions we need 
 In our group, you are invited to look at our team page and see that we are all experienced in the different languages ​​and skills, so this time we decided to divide the work regrading on the abilities of every member,and the representative regrading professional inquires in front of our organization is [Abed Akhras](https://github.com/abedakhras).
 
 ## Task Management
-[Issues](https://github.com/mutasemNidal/Adopt-Saba/issues)
-[Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
+* To see the issues and whom is assigned for each issue click[ here](https://github.com/mutasemNidal/Adopt-Saba/issues)
+* This is our [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1) that manege all the project
 
  * ### Total Estimation
 estimation for each iteration by [milestones](https://github.com/mutasemNidal/Adopt-Saba/milestones)
