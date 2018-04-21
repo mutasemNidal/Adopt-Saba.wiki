@@ -11,7 +11,7 @@
 5. [Documentation](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#documentation)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
-8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#process,-Methods-&-tools)
+8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#process-methods--tools)
 9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#next-iteration-planning)
 
 ## Relevant links:
