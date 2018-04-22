@@ -5,7 +5,7 @@
   * [Software requirements Specification](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification)
   * [Software Design Specification](https://github.com/mutasemNidal/Adopt-Saba/wiki/SDS)
 * User Manuals
-  * [Developer Manual]()
+  * [Developer Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/Developer-Manual)
   * [User Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
 * Iterations
   * [Iteration 0 ZFR](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR)
