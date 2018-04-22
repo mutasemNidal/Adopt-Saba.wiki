@@ -28,7 +28,7 @@ The ZFR contains List of User Stories that are sorted by the customer needs and 
 ZFR document describes which missions we already did and which missions we need to do.<br>
 
 ## Team Roles:
-In our group, you are invited to look at our team page and see that we are all experienced in the different languages ​​and skills, so this time we decided to divide the work regrading on the abilities of every member,and the representative regrading professional inquires in front of our organization is [Abed Akhras](https://github.com/abedakhras).
+In our group, you are invited to look at our team page and see that we are all experienced in the different languages ​​and skills, so this time we decided to divide the work regarding on the abilities of every member,and the representative regarding professional inquires in front of our organization is [Abed Akhras](https://github.com/abedakhras).
 
 ## Version Control 
 Our code using [VCS-GIT](https://github.com/mutasemNidal/Adopt-Saba/tree/master/Adopt-Saba)
