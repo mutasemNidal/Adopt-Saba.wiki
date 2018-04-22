@@ -17,6 +17,8 @@
 
 ## Relevant links:
 1. [Prototype](https://github.com/mutasemNidal/Adopt-Saba#first-prototype)
+2. [User Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
+3. [Developer Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/Developer-Manual)
 
 ## Iteration Goals:
 This ZFR document describes which missions we done already and which missions we want to do in the future with the priority of each issue.<br>
@@ -32,7 +34,7 @@ In our group, you are invited to look at our team page and see that we are all e
 Our code using [VCS-GIT](https://github.com/mutasemNidal/Adopt-Saba/tree/master/Adopt-Saba)
 ## Task Management
 * To see the issues and whom is assigned for each issue click[ here](https://github.com/mutasemNidal/Adopt-Saba/issues)
-* This is our [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1) that manege all the project
+* This is our [Missions Board](https://github.com/mutasemNidal/Adopt-Saba/projects/1) that manage all the project
 
  * ### Total Estimation
 estimation for each iteration by [milestones](https://github.com/mutasemNidal/Adopt-Saba/milestones)
