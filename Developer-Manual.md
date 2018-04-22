@@ -17,7 +17,7 @@ Our code is an open source code with copyrights to JCE.
 
 * We are using github for version control (doing the best we can to keep it up to date) we only merge working code (built) so the latest version of the code will be on github the server is deployed is GoDaddey.
 
-* Build Notes : written in ionic 2 we use visual code as our IDE to build and view on console type in the terminal<br> "Ionic Serve" -> will open local server at port 8100 Build Debug Version (.apk) : need to have android studio(android) / Swift IOS (MacBook) / an emulator to run the Debug the code is : Remove the cordova-console (rm –cordova console)Type: "Ionic android build" / "Ionic ios build" --release for example "Ionic android build --release".
+* Build Notes : written in ionic 2 we use visual code as our IDE to build and view on console type in the terminal "Ionic Serve" -> will open local server at port 8100 Build Debug Version (.apk) : need to have android studio(android) / Swift IOS (MacBook) / an emulator to run the Debug the code is : Remove the cordova-console (rm –cordova console)Type: "Ionic android build" / "Ionic ios build" --release for example "Ionic android build --release".
 
 * Test – will build set of tests (dynamically each time new addition) to insure correct functionality (too many manual checks take a lot of time to be performed after each release).
 * ALL releases will be (debug releases) before last iteration will do a final release present it to the client for feedback and last changed (no difference between release and debug version).
