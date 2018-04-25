@@ -1,4 +1,4 @@
-# Iteration 1 - MVP
+# Iteration 1 - Minimum Viable Product
 
 ## Content 
 1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#relevant-links)
