@@ -20,7 +20,7 @@
 4. [Issues list](https://github.com/mutasemNidal/Adopt-Saba/issues)
 
 ## Iteration Goals:
-### In this Iteration we will do:
+**=> In this Iteration we will do:**
 1. The login page for the application and the website 
 2. Start and end shift in the application - the stopwatch component 
 3. The clock and the date component in the application 
@@ -68,10 +68,10 @@ We estimate the work length to be at 2 weeks.
 
  * ### Screen shots for the board 
    * ### back log missions and sprint images
-<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png" width="1000px" height="500px">
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png" width="1000px" height="500px"></a>
 
    * ### Iteration Planning
-<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png" width="800px" height="400px">
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png" width="800px" height="400px"></a>
 
    * ### After Completion
 nothing ready yet
