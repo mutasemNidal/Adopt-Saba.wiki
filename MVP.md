@@ -68,7 +68,7 @@ We estimate the work length to be at 2 weeks.
 
  * ### Screen shots for the board 
    * ### back log missions and sprint images
-<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png" width="1000px" height="500px"></a>
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png" width="1000px" height="500px"></a>
 
    * ### Iteration Planning
 <a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png" width="800px" height="400px"></a>
