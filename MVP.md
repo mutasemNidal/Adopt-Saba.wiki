@@ -1,17 +1,17 @@
 # Iteration 1 - MVP
 
 ## Content 
-1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#relevant-links)
-2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-goals)
-3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#team-roles)
-4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#task-management)
-    * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#total-estimation)
-    * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#screen-shots-for-the-board)
-5. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
-6. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
-7. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#process-methods--tools)
-8. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-conclusions)
-9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#next-iteration-planning)
+1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#relevant-links)
+2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-goals)
+3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#team-roles)
+4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#task-management)
+    * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#total-estimation)
+    * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#screen-shots-for-the-board)
+5. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#meeting-summaries)
+6. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#retrospective)
+7. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#process-methods--tools)
+8. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-conclusions)
+9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#next-iteration-planning)
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
