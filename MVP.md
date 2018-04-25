@@ -1,10 +1,107 @@
-# Iteration 1-MVP:
+# Iteration 1 - MVP
 
-## In this Iteration we will do:
+## Content 
+1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#relevant-links)
+2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-goals)
+3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#team-roles)
+4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#task-management)
+    * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#total-estimation)
+    * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#screen-shots-for-the-board)
+5. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#meeting-summaries)
+6. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#retrospective)
+7. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#process-methods--tools)
+8. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#iteration-conclusions)
+9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/ZFR#next-iteration-planning)
+
+## Relevant links:
+1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
+2. [User Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/User-Manual)
+3. [Developer Manual](https://github.com/mutasemNidal/Adopt-Saba/wiki/Developer-Manual)
+4. [Issues list](https://github.com/mutasemNidal/Adopt-Saba/issues)
+
+## Iteration Goals:
+### In this Iteration we will do:
 1. The login page for the application and the website 
 2. Start and end shift in the application - the stopwatch component 
 3. The clock and the date component in the application 
 4. The header and the nav bar.
 5. Create question form that contains all the client needs.
 
-Total Estimation 1 week.
+## Team Roles:
+Our team is dynamic and we usually working together on the different issues. During the work we divided into several categories, some were responsible for the design of the site, some renovated the documents and wrote new ones and some continued while writing the code.
+
+## Task Management
+### Total Estimation
+We estimate the work length to be at 2 weeks.
+
+### Create question form:[#12](https://github.com/mutasemNidal/Adopt-Saba/issues/12)
+**=> In this form we will create a form of question that the client wont:**
+1. what the volunteer done in the meeting .
+2. Is the volunteer took the grandfather outside the home .
+3. have you had emergencies situations during the meeting .<br>
+
+**=> Create the user interface for this form and he will be:**
+1. check box for what the volunteer do and for going outside the home .
+2. text area to write what happens in the emergency situation if it happen .
+
+### Create the header and the nav bar:[#9](https://github.com/mutasemNidal/Adopt-Saba/issues/9)
+=> In the header bar there will be the company icon and menu bar (that will create later)
+**=> In the nav bar there will be four buttons:**
+1. contact button that will allow the volunteer to call the coordinator and we will connect the api for this button in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/13) 
+2. notification button to see what the coordinators sends to their volunteers and we will connect this to the website in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/15) 
+3. calendar button that allow the volunteers to browses previous meetings reports and edit them and we will connect this to the database in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/24)   
+4. profile button that allow the volunteers to see their profiles and their meetings counted hours and we will connect this to the database in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/14)    
+
+### Create the timer area:[#10](https://github.com/mutasemNidal/Adopt-Saba/issues/10)
+**=> In this area will be four buttons and label:**
+1. start button to start the stopwatch 
+2. stop button to stop the stopwatch and start to fill the questions form that created in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/12)
+3. restart button to restart the stopwatch
+4. take picture button to open the camera and start take pictures for the meeting and the camera api will connect to this button in this [issue](https://github.com/mutasemNidal/Adopt-Saba/issues/11) 
+5. text label for the stopwatch to show the counter.
+
+### Create login page for the website:[#7](https://github.com/mutasemNidal/Adopt-Saba/issues/7)
+=> Here will be tow text fields to enter the username and the password and button to confirm and enter to the main page in the application.
+
+### Create login page for the application:[#17](https://github.com/mutasemNidal/Adopt-Saba/issues/17)
+=> Here will be tow text fields to enter the username and the password and button to confirm and enter to the main page in the website. 
+
+ * ### Screen shots for the board 
+   * ### back log missions and sprint images
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/backlog.png" width="1000px" height="500px">
+
+   * ### Iteration Planning
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png" width="800px" height="400px">
+
+   * ### After Completion
+nothing ready yet
+
+## Meeting Summaries
+After a meeting with the manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
+
+## Retrospective
+We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
+
+## Process, Methods & Tools
+**=> The course of work was divided as follows:**
+ * Rewriting the documents to improve the user and developer experience.
+ * Prototype testing in order to give the management of the organization an impression.<br>
+
+**=>Methods and tools:**
+In order to enable to test our application we have made use of firebase 
+
+## Iteration Conclusions
+Conclusions Iteration 1: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
+
+## Next Iteration Planning
+**=> In the next iteration(iter2-XYZ), the following functionality will be finished:**
+1. The login page for the application and the website 
+2. Start and end shift in the application - the stopwatch component 
+3. The clock and the date component in the application 
+4. The header and the nav bar.
+5. Create question form that contains all the client needs.<br>
+
+**=> In this Iteration we will do:**
+1. Create coordinator page.
+2. Finishing user and developer manual.
+3. Create volunteer profile.
