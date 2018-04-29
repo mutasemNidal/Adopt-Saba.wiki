@@ -4,7 +4,7 @@
 ### Mutasem-Nidal
 [![mutasem](https://avatars2.githubusercontent.com/u/23449250?s=120&v=4)](https://github.com/mutasemNidal)
 ### Abed-Akhras
-[![Abed-Akhras](https://avatars0.githubusercontent.com/u/15155190?s=400&v=4)](https://github.com/abedakhras)
+[![Abed-Akhras](https://avatars0.githubusercontent.com/u/15155190?s=120&v=4)](https://github.com/abedakhras)
 ### Diaaldin-Krea
 [![dia](https://avatars3.githubusercontent.com/u/37268629?s=120&u=bed032188dc7fedbef230cbac12b59098d173adf&v=4)](https://github.com/diaaldin)
 ### Ahmad-Asela
