@@ -1,17 +1,26 @@
 # Iteration 1 - Minimum Viable Product
 
 ## Content 
-1. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#relevant-links)
-2. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-goals)
-3. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#team-roles)
-4. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#task-management)
+1. [Done till now](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#done-till-now)
+2. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#relevant-links)
+3. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-goals)
+4. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#team-roles)
+5. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#task-management)
     * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#total-estimation)
     * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#screen-shots-for-the-board)
-5. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#meeting-summaries)
-6. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#retrospective)
-7. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#process-methods--tools)
-8. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-conclusions)
-9. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#next-iteration-planning)
+6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#meeting-summaries)
+7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#retrospective)
+8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#process-methods--tools)
+9. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#iteration-conclusions)
+10. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/MVP#next-iteration-planning)
+
+## Done till now:
+- [x] Live application and prototype
+- [x] Login page in the application 
+- [x] Header and nav bars in the application 
+- [x] Login page in the webSite
+- [ ] Timer area
+- [ ] Questions form in the application
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
