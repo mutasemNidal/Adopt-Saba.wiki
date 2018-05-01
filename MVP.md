@@ -83,7 +83,14 @@ We estimate the work length to be at 2 weeks.
 <a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/Iter1-MVP.png" width="800px" height="400px"></a>
 
    * ### After Completion
-nothing ready yet
+1. #### Home page:
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png" width="1000px" height="500px"></a>
+
+2. #### Login page:
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png" width="1000px" height="500px"></a>
+
+3. #### Main page:
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png" width="1000px" height="500px"></a>
 
 ## Meeting Summaries
 After a meeting with the manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
