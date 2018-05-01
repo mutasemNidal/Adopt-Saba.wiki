@@ -84,13 +84,13 @@ We estimate the work length to be at 2 weeks.
 
    * ### After Completion
 1. #### Home page:
-<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png" width="450px" height="500px"></a>
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/home.png" width="400px" height="500px"></a>
 
 2. #### Login page:
-<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png" width="450px" height="500px"></a>
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/signIn.png" width="400px" height="500px"></a>
 
 3. #### Main page:
-<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png" width="450px" height="500px"></a>
+<a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/main.png" width="400px" height="500px"></a>
 
 ## Meeting Summaries
 After a meeting with the manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
