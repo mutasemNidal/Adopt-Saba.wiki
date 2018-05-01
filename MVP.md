@@ -114,3 +114,5 @@ Conclusions Iteration 1: We have set several tasks for ourselves and have been a
 1. Create coordinator page.
 2. Finishing user and developer manual.
 3. Create volunteer profile.
+4. Create register page.
+5. Creating user and developer manual.
