@@ -28,6 +28,14 @@
 
 ## Iteration Goals:
 **=> In this Iteration we will do:**
+1. The calendar button to the database.
+2. Slide menu for the application.
+3. The notification button.
+4. Contact with coordinator Api.
+5. Api for the camera.
+6. register page.
+7. user and developer manual.
+8. volunteer profile.
 
 ## Team Roles:
 
