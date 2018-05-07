@@ -45,5 +45,5 @@
 ## Iteration Conclusions
 
 ## Next Iteration Planning
-**=> In the next iteration[(iter2-appFinishing)](https://github.com/mutasemNidal/Adopt-Saba/milestone/3), the following 
+**=> In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing), the following 
 **=> In this Iteration we will do:**
