@@ -1,1 +1,49 @@
-.
+# Iteration 2 - app finishing
+
+## Content 
+1. [Done till now](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#done-till-now)
+2. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#relevant-links)
+3. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#iteration-goals)
+4. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#team-roles)
+5. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#task-management)
+    * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#total-estimation)
+    * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#screen-shots-for-the-board)
+6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#meeting-summaries)
+7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#retrospective)
+8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#process-methods--tools)
+9. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#iteration-conclusions)
+10. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#next-iteration-planning)
+
+## Done till now:
+- [ ] 
+
+## Relevant links:
+
+## Iteration Goals:
+**=> In this Iteration we will do:**
+
+## Team Roles:
+
+## Task Management
+### Total Estimation
+ * ### Screen shots for the board 
+   * ### back log missions and sprint images
+
+   * ### Iteration Planning
+
+   * ### After Completion
+
+## Meeting Summaries
+
+## Retrospective
+
+## Process, Methods & Tools
+**=> The course of work was divided as follows:**
+
+**=>Methods and tools:**
+
+## Iteration Conclusions
+
+## Next Iteration Planning
+**=> In the next iteration[(iter2-appFinishing)](https://github.com/mutasemNidal/Adopt-Saba/milestone/3), the following 
+**=> In this Iteration we will do:**
