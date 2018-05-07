@@ -15,7 +15,14 @@
 10. [Next Iteration Planning](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#next-iteration-planning)
 
 ## Done till now:
-- [ ] 
+- [ ] Connect the calendar button to the database.
+- [ ] Create slide menu for the application.
+- [ ] Create the notification button.
+- [ ] Contact with coordinator api.
+- [ ] Create the api for the camera.
+- [ ] Create register page.
+- [ ] Creating user and developer manual.
+- [ ] Create volunteer profile. 
 
 ## Relevant links:
 
