@@ -19,8 +19,8 @@
 - [x] Login page in the application 
 - [x] Header and nav bars in the application 
 - [x] Login page in the webSite
-- [ ] Timer area
-- [ ] Questions form in the application
+- [x] Timer area
+- [x] Questions form in the application
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
