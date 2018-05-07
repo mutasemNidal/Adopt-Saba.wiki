@@ -110,7 +110,7 @@ In order to enable to test our application we have made use of firebase
 Conclusions Iteration 1: We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application.
 
 ## Next Iteration Planning
-**=> In the next iteration[(iter2-XYZ)](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-xyz), the following functionality will be finished:**
+**=> In the next iteration[(iter2-appFinishing)](https://github.com/mutasemNidal/Adopt-Saba/milestone/3), the following functionality will be finished:**
 1. The login page for the application and the website 
 2. Start and end shift in the application - the stopwatch component 
 3. The clock and the date component in the application 
@@ -118,8 +118,11 @@ Conclusions Iteration 1: We have set several tasks for ourselves and have been a
 5. Create question form that contains all the client needs.<br>
 
 **=> In this Iteration we will do:**
-1. Create coordinator page.
-2. Finishing user and developer manual.
-3. Create volunteer profile.
-4. Create register page.
-5. Creating user and developer manual.
+1. Connect the calendar button to the database.
+2. Create slide menu for the application.
+3. Create the notification button.
+4. Contact with coordinator api.
+5. Create the api for the camera.
+6. Create register page.
+7. Creating user and developer manual.
+8. Create volunteer profile.
