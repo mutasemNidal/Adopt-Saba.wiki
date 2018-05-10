@@ -25,6 +25,8 @@
 - [ ] Create volunteer profile. 
 
 ## Relevant links:
+1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
+2. [iter2-appFinishing](https://github.com/mutasemNidal/Adopt-Saba/milestone/3)
 
 ## Iteration Goals:
 **=> In this Iteration we will do:**
@@ -38,6 +40,14 @@
 8. volunteer profile.
 
 ## Team Roles:
+1. The calendar button to the database will be done by [Diaaldin](https://github.com/diaaldin)
+2. Slide menu for the application will be done by [Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin)
+3. The notification button will be done by [Abed Akhras](https://github.com/abedakhras)
+4. Contact with coordinator Api will be done by [Mutasem Nidal](https://github.com/mutasemNidal)
+5. Api for the camera will be done by [Diaaldin](https://github.com/diaaldin)
+6. register page will be done by [Mutasem Nidal](https://github.com/mutasemNidal)
+7. user and developer manual will be done by [Diaaldin](https://github.com/diaaldin)
+8. volunteer profile will be done by [Ahmad Asela](https://github.com/a7mad799) & [Tamer Dwyat](https://github.com/tameram)
 
 ## Task Management
 ### Total Estimation
