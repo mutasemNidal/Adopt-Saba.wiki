@@ -40,17 +40,21 @@
 8. volunteer profile.
 
 ## Team Roles:
-1. The calendar button to the database will be done by [Diaaldin](https://github.com/diaaldin)
-2. Slide menu for the application will be done by [Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin)
-3. The notification button will be done by [Abed Akhras](https://github.com/abedakhras)
-4. Contact with coordinator Api will be done by [Mutasem Nidal](https://github.com/mutasemNidal)
-5. Api for the camera will be done by [Diaaldin](https://github.com/diaaldin)
-6. register page will be done by [Mutasem Nidal](https://github.com/mutasemNidal)
-7. user and developer manual will be done by [Diaaldin](https://github.com/diaaldin)
-8. volunteer profile will be done by [Ahmad Asela](https://github.com/a7mad799) & [Tamer Dwyat](https://github.com/tameram)
+| # | Task |Done By|
+|---|------|-------|
+| 1 |Make the calendar button|[Diaaldin](https://github.com/diaaldin)|
+| 2 |Make the slide menu for the application|[Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin)|
+| 3 |Make the notification button|[Abed Akhras](https://github.com/abedakhras)|
+| 4 |Contact with coordinator Api| [Mutasem Nidal](https://github.com/mutasemNidal)|
+| 5 |Api for the camera|[Diaaldin](https://github.com/diaaldin)|
+| 6 |register page|[Mutasem Nidal](https://github.com/mutasemNidal)|
+| 7 |user and developer manual|[Diaaldin](https://github.com/diaaldin)|
+| 8 |volunteer profile|[Ahmad Asela](https://github.com/a7mad799) & [Tamer Dwyat](https://github.com/tameram)|
+| 9 |Wiki documentation|[Diaaldin](https://github.com/diaaldin)|
 
 ## Task Management
 ### Total Estimation
+We estimate the work length to be at 15 days.
  * ### Screen shots for the board 
    * ### back log missions and sprint images
 
