@@ -29,7 +29,7 @@
 2. [iter2-appFinishing](https://github.com/mutasemNidal/Adopt-Saba/milestone/3)
 
 ## Iteration Goals:
-** => In this Iteration we will do:**
+**=>In this Iteration we will do:**
 1. The calendar button to the database.
 2. Slide menu for the application.
 3. The notification button.
@@ -68,36 +68,41 @@ We kept constant connection with the client all throughout this iteration, mainl
 
 ## Retrospective
 ### Create the calendar button and connect it to the database:[#24](https://github.com/mutasemNidal/Adopt-Saba/issues/24)
-** => In this button the user can see :**
+**=>In this button the user can see:**
 1. List that present all the meetings that the volunteer done in the month.
 2. Edit button that give the volunteer the option to edit any meeting in the month.
 
 ### Create slide menu for the application:[#26](https://github.com/mutasemNidal/Adopt-Saba/issues/26)
-** => In the slide menu the user can navigate in easy way between the pages and he also can find the log out button.
-**
+**=>In the slide menu the user can navigate in easy way between the pages and he also can find the log out button.**
 
 ### Create the notification button:[#15](https://github.com/mutasemNidal/Adopt-Saba/issues/15)
-** => In the notification button the volunteer can see all the coordinator messages **
+**=>In the notification button the volunteer can see all the coordinator messages**
 
 ### Contact with coordinator api:[#13](https://github.com/mutasemNidal/Adopt-Saba/issues/13)
-** => In the button the volunteer cab call the coordinator in easy and fast way**
+**=>In the button the volunteer cab call the coordinator in easy and fast way**
 
 ### Create the api for the camera:[#11](https://github.com/mutasemNidal/Adopt-Saba/issues/11)
-** => In this button the volunteer can access the camera to take pictures for the meeting **
+**=>In this button the volunteer can access the camera to take pictures for the meeting**
 
 ### Create the register page:[#8](https://github.com/mutasemNidal/Adopt-Saba/issues/8)
-** => In the register page the volunteer will enter all the necessary information and wait for the coordinator to accept his request to join (this is a client request) **
+**=>In the register page the volunteer will enter all the necessary information and wait for the coordinator to accept his request to join (this is a client request)**
 
 ### Create volunteer profile:[#14](https://github.com/mutasemNidal/Adopt-Saba/issues/14)
-** => Here the volunteer can see his informations**
+**=>Here the volunteer can see his informations**
 
 ## Process, Methods & Tools
-** => The course of work was divided as follows:**
+**=>The course of work was divided as follows:**
 
-** =>Methods and tools:**
+**=>Methods and tools:**
 
 ## Iteration Conclusions
 
 ## Next Iteration Planning
 ** => In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing), the following 
 ** => In this Iteration we will do:**
+1. create coordinator page.
+2. create reports list.
+3. create volunteer list.
+4. create coordinator profile.
+5. create admin page .
+6. Preparing database.
