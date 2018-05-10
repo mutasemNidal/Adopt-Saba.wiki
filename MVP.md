@@ -93,7 +93,7 @@ We estimate the work length to be at 2 weeks.
 <a href="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/main.png"><img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/main.png" width="400px" height="500px"></a>
 
 ## Meeting Summaries
-After a meeting with the manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
+After a meeting with the manager of the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 
 ## Retrospective
 We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past. We renovated documents that lacked information and detailed what was happening behind the scenes.
