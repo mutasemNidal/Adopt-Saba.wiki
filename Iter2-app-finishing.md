@@ -108,7 +108,7 @@ We kept constant connection with the client all throughout this iteration, mainl
 7. user and developer manual.
 8. volunteer profile.
 
-**=>In this Iteration we will do:**
+**=>And we will do:**
 1. create coordinator page.
 2. create reports list.
 3. create volunteer list.
