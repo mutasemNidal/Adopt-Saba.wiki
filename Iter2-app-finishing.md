@@ -98,7 +98,7 @@ We kept constant connection with the client all throughout this iteration, mainl
 ## Iteration Conclusions
 
 ## Next Iteration Planning
-** => In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing),we will be done:**
+**=>In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing),we will be done:**
 1. The calendar button to the database.
 2. Slide menu for the application.
 3. The notification button.
