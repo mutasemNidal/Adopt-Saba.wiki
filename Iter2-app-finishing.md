@@ -98,8 +98,17 @@ We kept constant connection with the client all throughout this iteration, mainl
 ## Iteration Conclusions
 
 ## Next Iteration Planning
-** => In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing), the following 
-** => In this Iteration we will do:**
+** => In the next iteration[(iter3-WebSiteFinishing)](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter3-WebSiteFinishing),we will be done:**
+1. The calendar button to the database.
+2. Slide menu for the application.
+3. The notification button.
+4. Contact with coordinator Api.
+5. Api for the camera.
+6. register page.
+7. user and developer manual.
+8. volunteer profile.
+
+**=>In this Iteration we will do:**
 1. create coordinator page.
 2. create reports list.
 3. create volunteer list.
