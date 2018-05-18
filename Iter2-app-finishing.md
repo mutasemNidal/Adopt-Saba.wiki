@@ -16,13 +16,13 @@
 
 ## Done till now:
 - [ ] Connect the calendar button to the database.
-- [ ] Create slide menu for the application.
+- [x] Create slide menu for the application.
 - [ ] Create the notification button.
 - [ ] Contact with coordinator api.
 - [ ] Create the api for the camera.
-- [ ] Create register page.
+- [x] Create register page.
 - [ ] Creating user and developer manual.
-- [ ] Create volunteer profile. 
+- [x] Create volunteer profile. 
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
