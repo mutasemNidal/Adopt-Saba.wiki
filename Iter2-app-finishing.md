@@ -18,10 +18,10 @@
 - [ ] Connect the calendar button to the database.
 - [x] Create slide menu for the application.
 - [ ] Create the notification button.
-- [ ] Contact with coordinator api.
-- [ ] Create the api for the camera.
+- [x] Contact with coordinator api.
+- [x] Create the api for the camera.
 - [x] Create register page.
-- [ ] Creating user and developer manual.
+- [x] Creating user and developer manual.
 - [x] Create volunteer profile. 
 
 ## Relevant links:
