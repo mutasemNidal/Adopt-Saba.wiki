@@ -42,7 +42,7 @@ For information in Hebrew enter [here](https://drive.google.com/open?id=12xhCzl1
   * [StakeHolder Table](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#stakeholder-table)
   * [Main Use Case Diagrams](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#main-use-case-diagrams)
   * [Application Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#application-use-case)
-  * [Site Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#site-use-case)
+  * [Reports Storage Use Case](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#reports-storage-use-case)
 * [User Stories](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#user-stories)
 * [Other non functional requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#other-non-functional-requirements)
   * [Hardware Requirements](https://github.com/mutasemNidal/Adopt-Saba/wiki/SRS-Software-Requirements-Specification#hardware-requirements)
