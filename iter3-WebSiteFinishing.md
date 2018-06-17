@@ -66,16 +66,19 @@
 ## Meeting Summaries
 We kept constant connection with the client all throughout this iteration, mainly by mail and phone.
 ## Retrospective
-  <br>**Month Volunteer Reports Tables 🥇**
-       1. list of all the reports which volunteer sent . 
-       2. support sort and filter options .
-       3. The table Built with professional UI & UX  .
-<br>**Volunteer and Coordinator List in left side 🥇**
-       1. list of the all Coordinators in the admin management page .  
-       2. list of all volunteers which connect to the coordinator in the coordinator management page .
-<br>**Fancy Box to Show profile details 🥇**
-       1. fancy box with black background in center of the screen .
-       2. easy to open/close it .
-<br>**single page of coordinator and admin login  🥇** 
-       1. the page handled easy .
-       2. fast response for the Http request after login click.
+**Month Volunteer Reports Tables 🥇**
+1. list of all the reports which volunteer sent . 
+2. support sort and filter options .
+3. The table Built with professional UI & UX  .
+
+**Volunteer and Coordinator List in left side 🥇**
+1. list of the all Coordinators in the admin management page .  
+2. list of all volunteers which connect to the coordinator in the coordinator management page .
+
+**Fancy Box to Show profile details 🥇**
+1. fancy box with black background in center of the screen .
+2. easy to open/close it .
+
+**single page of coordinator and admin login  🥇** 
+1. the page handled easy .
+2. fast response for the Http request after login click.
