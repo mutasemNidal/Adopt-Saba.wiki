@@ -29,3 +29,25 @@
 - [x] put all SQL Queries in the model part
 - [x] put all html and js files in the view part 
 - [x] control all data and process it in the controller part 
+## Relevant links:
+1. [WebsitePage](http://adoptsaba.com/)
+2. [iter2-appFinishing](https://github.com/mutasemNidal/Adopt-Saba/milestone/3)
+3. [GoDaddy](https://il.godaddy.com/en/offers/domains?isc=goflis07&countryview=1&currencyType=ILS&slid=&pgrid=2029266647&ptaid=aud-376602738605:kwd-88659201&mkwid=saJin4Yf7_pcrid_243606542856_pkw_godaddy_pmt_e_pdv_c_&gclid=CjwKCAjwjZjZBRAZEiwAPeLSK-puKQLlZYInR8b9XLuD-6vbH8P5-Hmkj3Obx44R10uukaZUTm8DfRoCcUwQAvD_BwE) server we used to host the web server . 
+
+## Team Roles:
+| # | Task |BackEnd|FrontEnd|Done By|
+|---|------|-------|-------|--------|
+| 1 |  create Login Page AdoptSaba.com   |      | :triangular_flag_on_post: | [Diaaldin](https://github.com/diaaldin) |
+| 2 |   create Admin Manager Page  AdoptSaba.com/admin   |      | :triangular_flag_on_post: |  [Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin) |
+| 3 |  create a SQL database which type is mariaDB in godaddy server .   |   :triangular_flag_on_post:   |  | [Abed Akhras](https://github.com/abedakhras) |
+| 4 |  create FTB account to connect the server and upload the file .   |   :triangular_flag_on_post:   |  | [Abed Akhras](https://github.com/abedakhras) & [Ahmad Asela](https://github.com/a7mad799) |
+| 5 |  create Coordinators Manager Page  AdoptSaba.com/Coordinator  |      | :triangular_flag_on_post: | [Ahmad Asela](https://github.com/a7mad799) & [Tamer Dwyat](https://github.com/tameram) |
+| 6 |  create folder and divide it as a MVC frameWork.   |   :triangular_flag_on_post:    | | [Diaaldin](https://github.com/diaaldin) & [Abed Akhras](https://github.com/abedakhras) |
+| 7 |  Header menu [ search bar ]  |      | :triangular_flag_on_post: | [Diaaldin](https://github.com/diaaldin) & [Ahmad Asela](https://github.com/a7mad799) |
+| 8 |  Left Aside [Profile , Add Form , Coordinator List , Volunteer List]  |      | :triangular_flag_on_post: |  [Mutasem Nidal](https://github.com/mutasemNidal) & [Abed Akhras](https://github.com/abedakhras) |
+| 9 |  Profile Box Show for [volunteer , coordinator , admin] .  |      | :triangular_flag_on_post: | [Diaaldin](https://github.com/diaaldin) & [Mutasem Nidal](https://github.com/mutasemNidal) |
+| 10 | Report Table with all Addition [sort , filter] .  |      | :triangular_flag_on_post: | [Diaaldin](https://github.com/diaaldin) & [Tamer Dwyat](https://github.com/tameram) |
+| 11 | Report Table with all Addition [sort , filter] .  |      | :triangular_flag_on_post: | Mutasem Nidal](https://github.com/mutasemNidal) & [Tamer Dwyat](https://github.com/tameram) |
+| 12 |  control all data and process it in the controller part  |  :triangular_flag_on_post:    | | [Abed Akhras](https://github.com/abedakhras) & [Diaaldin](https://github.com/diaaldin) |
+| 13 |  put all SQL Queries in the model part  |  :triangular_flag_on_post:    | | [Abed Akhras](https://github.com/abedakhras) & [Tamer Dwyat](https://github.com/tameram) |
+| 14 |  put all html and js files in the view part |  :triangular_flag_on_post:    | | [Abed Akhras](https://github.com/abedakhras) & [Tamer Dwyat](https://github.com/tameram) |
