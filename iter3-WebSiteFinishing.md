@@ -63,6 +63,20 @@
 | 13 |  put all SQL Queries in the model part  |  :triangular_flag_on_post:    | | [Abed Akhras](https://github.com/abedakhras) & [Tamer Dwyat](https://github.com/tameram) |
 | 14 |  put all html and js files in the view part |  :triangular_flag_on_post:    | | [Abed Akhras](https://github.com/abedakhras) & [Tamer Dwyat](https://github.com/tameram) |
 
+## Task Management
+### Total Estimation
+We estimate the work length to be at 15 days.
+ * ### Screen shots for the board 
+   * ### back log missions and sprint images
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/iter3.PNG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/iter3.PNG" width="1000px" height="500px"></a>
+   * ### Iteration Planning
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/project%20table.PNG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/project%20table.PNG" width="1000px" height="500px"></a>
+* ### Iteration done
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/done.PNG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/done.PNG" width="1000px" height="500px"></a>
+
+   * ### After Completion
+not ready yet
+
 ## Meeting Summaries
 We kept constant connection with the client all throughout this iteration, mainly by mail and phone.
 ## Retrospective
@@ -82,3 +96,11 @@ We kept constant connection with the client all throughout this iteration, mainl
 **single page of coordinator and admin login  🥇** 
 1. the page handled easy .
 2. fast response for the Http request after login click.
+
+## Process, Methods & Tools
+**=>The course of work was divided as follows:**
+
+**=>MVC model view controller**
+
+## Iteration Conclusions
+## Next Iteration Planning
