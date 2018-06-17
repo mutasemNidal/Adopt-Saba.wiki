@@ -34,6 +34,17 @@
 2. [iter2-appFinishing](https://github.com/mutasemNidal/Adopt-Saba/milestone/3)
 3. [GoDaddy](https://il.godaddy.com/en/offers/domains?isc=goflis07&countryview=1&currencyType=ILS&slid=&pgrid=2029266647&ptaid=aud-376602738605:kwd-88659201&mkwid=saJin4Yf7_pcrid_243606542856_pkw_godaddy_pmt_e_pdv_c_&gclid=CjwKCAjwjZjZBRAZEiwAPeLSK-puKQLlZYInR8b9XLuD-6vbH8P5-Hmkj3Obx44R10uukaZUTm8DfRoCcUwQAvD_BwE) server we used to host the web server . 
 
+## Iteration Goals:
+**In this Iteration we will do the frontEnd and backEnd pages:**
+1. The login admin and coordinator page.
+2. The Admin and Coordinator Manager Page.
+2. WEB SERVER SUPPORT API REST .
+4. API REST Depends on JSON data structure.
+5. Prepare MVC core .
+6. Prepare Database And SQL Queries.
+7. Prepare API rest server to ajax requests.
+8. create all the app page with provisional UI/UX .
+
 ## Team Roles:
 | # | Task |BackEnd|FrontEnd|Done By|
 |---|------|-------|-------|--------|
