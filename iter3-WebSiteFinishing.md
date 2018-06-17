@@ -74,8 +74,15 @@ We estimate the work length to be at 15 days.
 * ### Iteration done
 <a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/done.PNG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/done.PNG" width="1000px" height="500px"></a>
 
-   * ### After Completion
-not ready yet
+### After Completion
+**Login Page**
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/loginpage.JPG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/loginpage.JPG" width="1000px" height="500px"></a>
+
+**Report Page**
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/ReportBox.JPG?raw=true"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/ReportBox.JPG?raw=true" width="1000px" height="500px"></a>
+
+**Profile Update Box**
+<a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px"></a>
 
 ## Meeting Summaries
 We kept constant connection with the client all throughout this iteration, mainly by mail and phone.
