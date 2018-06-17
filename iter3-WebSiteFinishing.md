@@ -111,3 +111,7 @@ We kept constant connection with the client all throughout this iteration, mainl
 
 ## Iteration Conclusions
 ## Next Iteration Planning
+**we will do :**
+1. Finish all the documentation of the project
+2. review design and bug fix in the website
+3. review design and bug fix in the application
