@@ -1,9 +1,9 @@
 ## Content 
-1. [Done till now](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#done-till-now)
-2. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#relevant-links)
-3. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#iteration-goals)
+1. [Done till now](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter3-app-finishing#done-till-now)
+2. [Relevent Links](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter3-app-finishing#relevant-links)
+3. [Iteration Goals](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter3-app-finishing#iteration-goals)
 4. [Team Roles](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#team-roles)
-5. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#task-management)
+5. [Task Management](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter3-app-finishing#task-management)
     * [Total Estimation and missions](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#total-estimation)
     * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#screen-shots-for-the-board)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/Iter2-app-finishing#meeting-summaries)
