@@ -85,18 +85,21 @@ We estimate the work length to be at 15 days.
 <a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px"></a>
 
 ## test Scenarios: 
-1. create coordinator page:[#19](https://github.com/mutasemNidal/Adopt-Saba/issues/19)
+1. create coordinator profile: [#21](https://github.com/mutasemNidal/Adopt-Saba/issues/21)
+- [x] from the Admin page we created a new coordinates account and filling his main details.
+- [x] the account has been created and from it we updated the rest details.
+- [x] all the needed details has been updated and added to database and can be previewed any time by the Admin. 
 
-
-2. create volunteer list:[#23](https://github.com/mutasemNidal/Adopt-Saba/issues/23)
-- [x] we sent registration requests from new volunteers in order to register to the system.
-- [x] the coordinator decide to accept or decline this request by checking its credibility.
-- [x] the new volunteer page will be added to the list and can be previewed any time.
+2. create volunteer list: [#23](https://github.com/mutasemNidal/Adopt-Saba/issues/23)
+- [x] we sent registration requests as new volunteers in order to register to the system.
+- [x] in the coordinator page we decided to accept or decline these requests by checking their credibility.
+- [x] the accepted volunteers pages has been added to the list and can be previewed any time.
 
 3. create reports list: [#22](https://github.com/mutasemNidal/Adopt-Saba/issues/22)
-- [x] the volunteer send his last report including its date and hours number.
-- [x] if the list already have reports for this month, the hours number will be increased as the new report hours.
-- [x] if the list doesn't have reports for this month,new row will be added to the list with the new report details.
+- [x] from the volunteer side we sent many reports including their dates and hours number.
+- [x] when the volunteer list already has reports for this month, the hours number increased as the new report hours.
+- [x] when the volunteer list doesn't have reports for this month,new row added to the list with the new report details.
+
 
 
 ## Meeting Summaries
