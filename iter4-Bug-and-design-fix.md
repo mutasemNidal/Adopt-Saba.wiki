@@ -14,7 +14,9 @@
 9. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#iteration-conclusions)
 
 ## Done till now:
-- [ ] 
+- [x] Finish all the documentation of the project.
+- [x] Review design and bug fix in the website.
+- [x] Review design and bug fix in the application.
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
