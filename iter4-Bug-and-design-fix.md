@@ -18,27 +18,24 @@
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
-2. [iter2-appFinishing](https://github.com/mutasemNidal/Adopt-Saba/milestone/3)
+2. [iter2-Bug and design fix](https://github.com/mutasemNidal/Adopt-Saba/milestone/5)
 
 ## Iteration Goals:
 **=>In this Iteration we will do:**
+1. Finish all the documentation of the project.
+2. Review design and bug fix in the website.
+3. Review design and bug fix in the application.
 
 ## Team Roles:
 | # | Task |Done By|
 |---|------|-------|
-| 1 |Make the calendar button|[Diaaldin](https://github.com/diaaldin)|
-| 2 |Make the slide menu for the application|[Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin)|
-| 3 |Make the notification button|[Abed Akhras](https://github.com/abedakhras)|
-| 4 |Contact with coordinator Api| [Mutasem Nidal](https://github.com/mutasemNidal)|
-| 5 |Api for the camera|[Diaaldin](https://github.com/diaaldin)|
-| 6 |register page|[Mutasem Nidal](https://github.com/mutasemNidal)|
-| 7 |user and developer manual|[Diaaldin](https://github.com/diaaldin)|
-| 8 |volunteer profile|[Ahmad Asela](https://github.com/a7mad799) & [Tamer Dwyat](https://github.com/tameram)|
-| 9 |Wiki documentation|[Diaaldin](https://github.com/diaaldin)|
+| 1 |Finish all the documentation of the project|[Diaaldin](https://github.com/diaaldin)|
+| 2 |Review design and bug fix in the website|[Abed Akhras](https://github.com/abedakhras)|
+| 3 |Review design and bug fix in the application|[Mutasem Nidal](https://github.com/mutasemNidal) & [Diaaldin](https://github.com/diaaldin)|
 
 ## Task Management
 ### Total Estimation
-We estimate the work length to be at 15 days.
+We estimate the work length to be at 12 days.
  * ### Screen shots for the board 
    * ### back log missions and sprint images
 
