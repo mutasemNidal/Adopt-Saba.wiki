@@ -19,7 +19,7 @@
 - [x] create Coordinators Manager Page  AdoptSaba.com/Coordinator
 - [x] Header menu [ search bar ]
 - [x] Left Aside [Profile , Add Form , Coordinator List , Volunteer List]
-- [ ] Profile Box Show for [volunteer , coordinator , admin] .
+- [x] Profile Box Show for [volunteer , coordinator , admin] .
 - [x] Report Table with all Addition [sort , filter] .
 - [x] Log Out Button.
 ## Back End Page
