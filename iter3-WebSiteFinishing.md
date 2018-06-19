@@ -84,6 +84,21 @@ We estimate the work length to be at 15 days.
 **Profile Update Box**
 <a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px"></a>
 
+## test Scenarios: 
+1. create coordinator page:[#19](https://github.com/mutasemNidal/Adopt-Saba/issues/19)
+
+
+2. create volunteer list:[#23](https://github.com/mutasemNidal/Adopt-Saba/issues/23)
+- [x] we sent registration requests from new volunteers in order to register to the system.
+- [x] the coordinator decide to accept or decline this request by checking its credibility.
+- [x] the new volunteer page will be added to the list and can be previewed any time.
+
+3. create reports list: [#22](https://github.com/mutasemNidal/Adopt-Saba/issues/22)
+- [x] the volunteer send his last report including its date and hours number.
+- [x] if the list already have reports for this month, the hours number will be increased as the new report hours.
+- [x] if the list doesn't have reports for this month,new row will be added to the list with the new report details.
+
+
 ## Meeting Summaries
 We kept constant connection with the client all throughout this iteration, mainly by mail and phone.
 ## Retrospective
