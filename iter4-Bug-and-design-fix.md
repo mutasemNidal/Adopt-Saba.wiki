@@ -23,10 +23,14 @@
 2. [iter2-Bug and design fix](https://github.com/mutasemNidal/Adopt-Saba/milestone/5)
 
 ## Iteration Goals:
+The iteration 4 is about focus on finishing the app. 
+After this iteration we will deliver the app to the client to test on a real users.
+
 **=>In this Iteration we will do:**
-1. Finish all the documentation of the project.
-2. Review design and bug fix in the website.
-3. Review design and bug fix in the application.
+1. Finish all the issues.
+2. Fix all the bugs and designing the application and the website.
+3. Deploy the app to a privet google play account.
+4. Finish all the relevant documents in wiki.
 
 ## Team Roles:
 | # | Task |Done By|
@@ -46,15 +50,19 @@ We estimate the work length to be at 12 days.
    * ### After Completion
 
 ## Meeting Summaries
+After the meeting all the team members are almost finished  all the assignments that they have to do and we talk with the client about the meeting this week and we discuss about the website design  and we will fix some problems in the design.
 
 ## Retrospective
-### Create the calendar button and connect it to the database:[#24](https://github.com/mutasemNidal/Adopt-Saba/issues/24)
-**=>In this button the user can see:**
-1. List that present all the meetings that the volunteer done in the month.
-2. Edit button that give the volunteer the option to edit any meeting in the month.
+### In this iteration we will:
+1. Focus on testing.
+2. Finishing the final design with the costumer. 
+3. Adding "real" data to DB and storage, before delivering the product away.
 
-### Create slide menu for the application:[#26](https://github.com/mutasemNidal/Adopt-Saba/issues/26)
-**=>In the slide menu the user can navigate in easy way between the pages and he also can find the log out button.**
+### Working as a team:
+Team work is simplify the work in the project, all the ream members stay in touch to see each others progress and provide help when needed. we progress as much as possible in each iteration achieve our commitments to the client.
+
+### Lessons from the lecture or practice:
+We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
 ## Process, Methods & Tools
 
