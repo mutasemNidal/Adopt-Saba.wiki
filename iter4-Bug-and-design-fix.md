@@ -103,7 +103,7 @@ We learned so much, about teamwork, work division time management, interactions 
 
 <img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px">
 
-** How to install the application? **
+<br>** How to install the application? **
 Android devices: search on google play for the application in name "AdoptSaba" and use the app.
 IOS devices: search on app store for the application in name "AdoptSaba" and use the app.
 
