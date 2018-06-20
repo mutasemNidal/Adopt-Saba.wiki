@@ -70,7 +70,7 @@ Team work is simplify the work in the project, all the ream members stay in touc
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
 ## Test Scenarios:
-1. Create Apk file and manually testing everything so there is no errors or bugs.
+1. manually testing everything so there is no errors or bugs by adding new volunteers and test all the functionality.
 2. Create URL and manually testing everything so there is no errors or bugs.
 3. Testing DB after creating the Apk file if there is no bugs or errors.
 
