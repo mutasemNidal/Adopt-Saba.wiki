@@ -24,7 +24,7 @@
 
 ## Relevant links:
 1. [Main board](https://github.com/mutasemNidal/Adopt-Saba/projects/1)
-2. [iter2-Bug and design fix](https://github.com/mutasemNidal/Adopt-Saba/milestone/5)
+2. [iter4-Bug and design fix](https://github.com/mutasemNidal/Adopt-Saba/milestone/5)
 
 ## Iteration Goals:
 The iteration 4 is about focus on finishing the app. 
