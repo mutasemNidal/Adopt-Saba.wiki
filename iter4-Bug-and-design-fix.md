@@ -67,3 +67,21 @@ We learned so much, about teamwork, work division time management, interactions 
 ## Process, Methods & Tools
 
 ## Iteration Conclusions
+
+# Project Summery:
+## Delivery:
+**The product will be delivered in two forms:**
+1. The application will be delivered as an Apk application in google store and app store.
+2. The website will be delivered as a URL.
+3. The code and the documentation will be delivered in this GitHub repository.
+4.  User Manual with instruction to how installing the application and how to use the application and how to use the website.
+
+** How to install the application? **
+Android devices: search on google play for the application in name "AdoptSaba" and use the app.
+IOS devices: search on app store for the application in name "AdoptSaba" and use the app.
+
+## Work process:
+ * The work process through the project was done in Agile.
+ * Each iteration was 2 weeks 
+ * We meet the client at the end of each iteration.
+ * This work process was perfect for the team and gave us a feedback from the client every two weeks.
