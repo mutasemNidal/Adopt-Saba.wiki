@@ -1,4 +1,4 @@
-# Iteration 2 - app finishing
+# Iteration 4 Bug and design fix
 
 ## Content 
 1. [Done till now](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#done-till-now)
