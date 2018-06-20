@@ -96,6 +96,13 @@ We learned so much, about teamwork, work division time management, interactions 
 <img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145106_Ionic%20DevApp.jpg" height="500px" width="250px">
 <img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145245_Ionic%20DevApp.jpg" height="500px" width="250px">
 
+<br>**Screenshots for the application pages: **<br>
+<img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/loginpage.JPG" width="1000px" height="500px">
+
+<img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/ReportBox.JPG?raw=true" width="1000px" height="500px">
+
+<img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px">
+
 ** How to install the application? **
 Android devices: search on google play for the application in name "AdoptSaba" and use the app.
 IOS devices: search on app store for the application in name "AdoptSaba" and use the app.
