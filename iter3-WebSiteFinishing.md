@@ -128,6 +128,8 @@ We kept constant connection with the client all throughout this iteration, mainl
 **=>MVC model view controller**
 
 ## Iteration Conclusions
+We have set several tasks for the team members and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the website.
+
 ## Next Iteration Planning
 **we will do :**
 1. Finish all the documentation of the project
