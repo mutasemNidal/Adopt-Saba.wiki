@@ -11,6 +11,10 @@
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#retrospective)
 8. [Project Summery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#project-summery)
+    * [Delivery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#delivery) 
+    * [Work process](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#work-process)
+    * [Course Summary](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#course-summary)
+    * [Future plans for the product](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#future-plans-for-the-product)
 
 ## Done till now:
 - [x] Finish all the documentation of the project.
@@ -81,3 +85,14 @@ IOS devices: search on app store for the application in name "AdoptSaba" and use
  * Each iteration was 2 weeks 
  * We meet the client at the end of each iteration.
  * This work process was perfect for the team and gave us a feedback from the client every two weeks.
+
+## Course Summary:
+The course has given us:
+1. knowledge and instruments in planning, designing and executing a project of this suizefrom its inception to a working production state.
+2. In the course we exposed to a various new technologies that was unfamiliar for us.
+3. We learn how to work as a team in (Agile) ,learn how to work on a source control (git and github) environment in an appropriate way.
+4. We also learn how to work with a real client and how to match his requests with the team abilities and with the right technology tools for accomplish the project in time and with all the demands.
+
+## Future plans for the product:
+We do have plan to continue the project in the future (after the exams), we want to develop some functions in the application to work as expected. 
+
