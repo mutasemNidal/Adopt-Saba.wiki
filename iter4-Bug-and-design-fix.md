@@ -82,6 +82,20 @@ We learned so much, about teamwork, work division time management, interactions 
 3. The code and the documentation will be delivered in this GitHub repository.
 4.  User Manual with instruction to how installing the application and how to use the application and how to use the website.
 
+**Screenshots for the application pages: **<br>
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-144935_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-144947_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145004_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/Screenshot_20180620-145017_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145044_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145121_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145129_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145147_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145053_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145058_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145106_Ionic%20DevApp.jpg" height="500px" width="250px">
+<img src="https://raw.githubusercontent.com/mutasemNidal/Adopt-Saba/master/pic/Screenshot_20180620-145245_Ionic%20DevApp.jpg" height="500px" width="250px">
+
 ** How to install the application? **
 Android devices: search on google play for the application in name "AdoptSaba" and use the app.
 IOS devices: search on app store for the application in name "AdoptSaba" and use the app.
