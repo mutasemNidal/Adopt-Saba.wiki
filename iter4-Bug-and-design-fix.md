@@ -10,8 +10,7 @@
     * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#screen-shots-for-the-board)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#retrospective)
-8. [Process, Methods & Tools](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#process-methods--tools)
-9. [Iteration Conclusions](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#iteration-conclusions)
+8. [Project Summery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#project-summery)
 
 ## Done till now:
 - [x] Finish all the documentation of the project.
