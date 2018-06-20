@@ -65,10 +65,6 @@ Team work is simplify the work in the project, all the ream members stay in touc
 ### Lessons from the lecture or practice:
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
-## Process, Methods & Tools
-
-## Iteration Conclusions
-
 # Project Summery:
 ## Delivery:
 **The product will be delivered in two forms:**
