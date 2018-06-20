@@ -84,7 +84,7 @@ We estimate the work length to be at 15 days.
 **Profile Update Box**
 <a href="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG"><img src="https://github.com/mutasemNidal/Adopt-Saba/blob/master/pic/profileUpdate.JPG" width="1000px" height="500px"></a>
 
-## test Scenarios: 
+## Test Scenarios: 
 1. create coordinator profile: [#21](https://github.com/mutasemNidal/Adopt-Saba/issues/21)
 - [x] from the Admin page we created a new coordinates account and filling his main details.
 - [x] the account has been created and from it we updated the rest details.
