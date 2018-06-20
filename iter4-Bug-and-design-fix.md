@@ -10,7 +10,8 @@
     * [Screen shots for the board](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#screen-shots-for-the-board)
 6. [Meeting Summaries](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#meeting-summaries)
 7. [Retrospective](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#retrospective)
-8. [Project Summery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#project-summery)
+8. [Test Scenarios](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#test-scenarios)
+9. [Project Summery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#project-summery)
     * [Delivery](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#delivery) 
     * [Work process](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#work-process)
     * [Course Summary](https://github.com/mutasemNidal/Adopt-Saba/wiki/iter4-Bug-and-design-fix#course-summary)
@@ -68,6 +69,11 @@ Team work is simplify the work in the project, all the ream members stay in touc
 ### Lessons from the lecture or practice:
 We learned so much, about teamwork, work division time management, interactions with client and negotiations. The lectures provide us with the infrastructure to cope with such big projects.
 
+## Test Scenarios:
+1. Create Apk file and manually testing everything so there is no errors or bugs.
+2. Create URL and manually testing everything so there is no errors or bugs.
+3. Testing DB after creating the Apk file if there is no bugs or errors.
+
 # Project Summery:
 ## Delivery:
 **The product will be delivered in two forms:**
@@ -87,11 +93,16 @@ IOS devices: search on app store for the application in name "AdoptSaba" and use
  * This work process was perfect for the team and gave us a feedback from the client every two weeks.
 
 ## Course Summary:
-The course has given us:
+**The course has given us:**
 1. knowledge and instruments in planning, designing and executing a project of this suizefrom its inception to a working production state.
 2. In the course we exposed to a various new technologies that was unfamiliar for us.
 3. We learn how to work as a team in (Agile) ,learn how to work on a source control (git and github) environment in an appropriate way.
 4. We also learn how to work with a real client and how to match his requests with the team abilities and with the right technology tools for accomplish the project in time and with all the demands.
+
+**Our conclusions from this project are as followed:**<br>
+1. Make the iterations a little bit shorter, but not too short - when the iterations were 2 weeks or more, people began to slack off. when they were too short - people became stressed.<br>
+2. Make sure to check up on the other teammates in short intervals - some team members need a guiding hand to make sure they always work when they have the time to do so. in such a short period of time, every minute is vital.<br>
+3. Don't bite off more than you can chew - we needed to spread the work in a different way. we ended up working on too many "heavy" tasks at one iteration and then working on a lot of "light" tasks on another iteration. we needed more balance in the spread of tasks.
 
 ## Future plans for the product:
 We do have plan to continue the project in the future (after the exams), we want to develop some functions in the application to work as expected. 
